@@ -1,7 +1,4 @@
 date,ticker,score,verdict,sector,s1_trend,s2_fund,s3_risk,s4_news,fscore,delivery_pct,entry,stop,target_1r,target_2r,why,headline,diversified
-2026-12-01,MEDANTA,5,TRUST,Healthcare,True,True,True,True,5.0,,1436.9,1409.4,1464.4,1491.9,cleared all 5 gates,Global Health Limited's (NSE:MEDANTA) Popularity With Investors Is Under Threat From Overpricing - Simply Wall St,True
-2026-12-01,DRREDDY,5,DROP,Healthcare,True,False,True,True,3.0,,1366.9,1365.39,1368.41,1369.92,failed: Fundamentals,Dr Reddy’s secures tentative US FDA approval for generic injectable HIV prevention drug; stock rises 1% - Upstox,False
-2026-12-01,KRISHANA,5,DROP,Basic Materials,True,False,True,True,5.0,,240.44,237.5,243.38,246.32,failed: Fundamentals,Krishana Phoschem's (NSE:KRISHANA) Earnings Are Weaker Than They Seem - Simply Wall St,False
-2026-12-01,ASIANPAINT,5,DROP,Basic Materials,False,True,True,True,7.0,,2546.1,2508.3,2583.9,2621.7,failed: Trend & RS,ASIANPAINT Forecast — Price Target — Prediction for 2027 - TradingView,False
-2026-12-01,ABCAPITAL,5,DROP,Financial Services,True,False,True,True,,,410.3,402.5,418.1,425.9,failed: Fundamentals,"Aditya Birla Capital (NSE:ABCAPITAL) Announces ABCL AI Day Event for Investors on December 1, 2026 - Kalkine Media",False
-2026-12-01,SANATHAN,5,DROP,Consumer Cyclical,True,False,False,True,4.0,,564.35,537.9,590.8,617.25,"failed: Fundamentals, Risk",SANATHAN Share Price Today - Sanathan Textiles on NSE/BSE - scanx.trade,False
+2026-12-02,ASTERDM,5,DROP,Healthcare,True,False,True,True,5.0,,740.45,725.1,755.8,771.15,failed: Fundamentals,ASTERDM Forecast — Price Target — Prediction for 2027 - TradingView,False
+2026-12-02,DCBBANK,5,DROP,Financial Services,True,True,True,False,,,224.34,219.35,229.33,234.32,failed: News,DCB Bank RBI Approval Bandhan Mutual Fund Stake 9.99% - Kalkine India,False
+2026-12-02,ULTRACEMCO,5,DROP,Basic Materials,False,True,True,True,7.0,,12400.0,12225.0,12575.0,12750.0,failed: Trend & RS,ULTRACEMCO Forecast — Price Target — Prediction for 2027 - TradingView,False
