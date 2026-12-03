@@ -1,4 +1,7 @@
 date,ticker,score,verdict,sector,s1_trend,s2_fund,s3_risk,s4_news,fscore,delivery_pct,entry,stop,target_1r,target_2r,why,headline,diversified
-2026-12-02,ASTERDM,5,DROP,Healthcare,True,False,True,True,5.0,,740.45,725.1,755.8,771.15,failed: Fundamentals,ASTERDM Forecast — Price Target — Prediction for 2027 - TradingView,False
-2026-12-02,DCBBANK,5,DROP,Financial Services,True,True,True,False,,,224.34,219.35,229.33,234.32,failed: News,DCB Bank RBI Approval Bandhan Mutual Fund Stake 9.99% - Kalkine India,False
-2026-12-02,ULTRACEMCO,5,DROP,Basic Materials,False,True,True,True,7.0,,12400.0,12225.0,12575.0,12750.0,failed: Trend & RS,ULTRACEMCO Forecast — Price Target — Prediction for 2027 - TradingView,False
+2026-12-03,MINDACORP,5,TRUST,Consumer Cyclical,True,True,True,True,7.0,,712.2,704.35,720.05,727.9,cleared all 5 gates,MINDACORP Forecast — Price Target — Prediction for 2027 - TradingView,True
+2026-12-03,PHOENIXLTD,5,TRUST,Real Estate,True,True,True,True,6.0,,2240.0,2185.0,2295.0,2350.0,cleared all 5 gates,PHOENIXLTD Forecast — Price Target — Prediction for 2027 - TradingView,True
+2026-12-03,THELEELA,5,DROP,Consumer Cyclical,True,False,True,True,8.0,,690.0,668.6,711.4,732.8,failed: Fundamentals,Leela Palaces Hotels & Resorts Limited's (NSE:THELEELA) Popularity With Investors Is Under Threat From Overpricing - Simply Wall St,False
+2026-12-03,ABCAPITAL,5,DROP,Financial Services,True,False,True,True,,,411.5,404.0,419.0,426.5,failed: Fundamentals,Aditya Birla Capital Share Price - Live NSE: ABCAPITAL Stock Price & Chart - Upstox,False
+2026-12-03,TATACOMM,5,DROP,Communication Services,False,False,True,True,6.0,,1745.2,1690.0,1800.4,1855.6,"failed: Trend & RS, Fundamentals","Tata Communications (NSE:TATACOMM) Issues 8,417 Shares Under RSU 2023 Plan: Key Details & Investor Impact - Kalkine Media",False
+2026-12-03,PVRINOX,5,DROP,Communication Services,True,False,True,True,9.0,,1665.6,1626.0,1705.2,1744.8,failed: Fundamentals,"PVR Inox Buyback Opens On 10 September: Key Dates, Price And Eligibility - Kotak Neo",False
