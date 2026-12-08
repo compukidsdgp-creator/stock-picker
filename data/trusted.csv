@@ -1,7 +1,6 @@
 date,ticker,score,verdict,sector,s1_trend,s2_fund,s3_risk,s4_news,fscore,delivery_pct,entry,stop,target_1r,target_2r,why,headline,diversified
-2026-12-05,MINDACORP,5,TRUST,Consumer Cyclical,True,True,True,True,7.0,,712.2,704.35,720.05,727.9,cleared all 5 gates,MINDACORP Forecast — Price Target — Prediction for 2027 - TradingView,True
-2026-12-05,PHOENIXLTD,5,TRUST,Real Estate,True,True,True,True,6.0,,2240.0,2185.0,2295.0,2350.0,cleared all 5 gates,PHOENIXLTD Forecast — Price Target — Prediction for 2027 - TradingView,True
-2026-12-05,THELEELA,5,DROP,Consumer Cyclical,True,False,True,True,8.0,,690.0,668.6,711.4,732.8,failed: Fundamentals,"This hotel Q1 profit soared 460%; stock hit new high, up 11% in two days - Business Standard",False
-2026-12-05,ABCAPITAL,5,DROP,Financial Services,True,False,True,True,,,411.5,404.0,419.0,426.5,failed: Fundamentals,Aditya Birla Capital ABCAPITAL AI Day Investor Presentation - Kalkine India,False
-2026-12-05,TATACOMM,5,DROP,Communication Services,False,False,True,True,6.0,,1745.2,1690.0,1800.4,1855.6,"failed: Trend & RS, Fundamentals","Tata Communications (NSE:TATACOMM) Issues 8,417 Shares Under RSU 2023 Plan: Key Details & Investor Impact - Kalkine Media",False
-2026-12-05,PVRINOX,5,DROP,Communication Services,True,False,True,True,9.0,,1665.6,1626.0,1705.2,1744.8,failed: Fundamentals,"PVR Inox Buyback Opens On 10 September: Key Dates, Price And Eligibility - Kotak Neo",False
+2026-12-08,KIMS,5,DROP,Healthcare,True,False,True,True,4,,769.8,759.15,780.45,791.1,failed: Fundamentals,KIMS Forecast — Price Target — Prediction for 2027 - TradingView,False
+2026-12-08,MBAPL,5,DROP,Basic Materials,True,True,True,True,3,,194.94,189.65,200.23,205.52,F-score 3<4,Madhya Bharat Agro Products (NSE:MBAPL) Posted Healthy Earnings But There Are Some Other Factors To Be Aware Of - Simply Wall St,False
+2026-12-08,SULA,5,DROP,Consumer Defensive,False,False,False,True,5,,138.25,132.8,143.7,149.15,"failed: Trend & RS, Fundamentals, Risk",Sula Vineyards (NSEI:SULA) Stock Forecast & Analyst Predictions - Simply Wall St,False
+2026-12-08,TINNARUBR,5,DROP,Basic Materials,True,True,False,True,5,,913.1,870.0,956.2,999.3,failed: Risk,Tinna Rubber TINNARUBR: Second Chile Subsidiary Investment - Kalkine India,False
+2026-12-08,IVALUE,5,DROP,Technology,False,False,False,True,3,,239.65,223.56,255.74,271.83,"failed: Trend & RS, Fundamentals, Risk",Creador exits Ivalue Infosolutions; promoter offloads 1.88% stake in Indo Tech Transformers - Moneycontrol.com,False
