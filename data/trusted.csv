@@ -1,6 +1,4 @@
 date,ticker,score,verdict,sector,s1_trend,s2_fund,s3_risk,s4_news,fscore,delivery_pct,entry,stop,target_1r,target_2r,why,headline,diversified
-2026-12-08,KIMS,5,DROP,Healthcare,True,False,True,True,4,,769.8,759.15,780.45,791.1,failed: Fundamentals,KIMS Forecast — Price Target — Prediction for 2027 - TradingView,False
-2026-12-08,MBAPL,5,DROP,Basic Materials,True,True,True,True,3,,194.94,189.65,200.23,205.52,F-score 3<4,Madhya Bharat Agro Products (NSE:MBAPL) Posted Healthy Earnings But There Are Some Other Factors To Be Aware Of - Simply Wall St,False
-2026-12-08,SULA,5,DROP,Consumer Defensive,False,False,False,True,5,,138.25,132.8,143.7,149.15,"failed: Trend & RS, Fundamentals, Risk",Sula Vineyards (NSEI:SULA) Stock Forecast & Analyst Predictions - Simply Wall St,False
-2026-12-08,TINNARUBR,5,DROP,Basic Materials,True,True,False,True,5,,913.1,870.0,956.2,999.3,failed: Risk,Tinna Rubber TINNARUBR: Second Chile Subsidiary Investment - Kalkine India,False
-2026-12-08,IVALUE,5,DROP,Technology,False,False,False,True,3,,239.65,223.56,255.74,271.83,"failed: Trend & RS, Fundamentals, Risk",Creador exits Ivalue Infosolutions; promoter offloads 1.88% stake in Indo Tech Transformers - Moneycontrol.com,False
+2026-12-09,SULA,5,DROP,—,False,False,False,True,5,,138.25,132.8,143.7,149.15,"failed: Trend & RS, Fundamentals, Risk",Sula Vineyards Shares Rally After New RTD Launch; Company Looks Beyond Its Core Premium Wine Business - Kotak Neo,False
+2026-12-09,LALPATHLAB,5,DROP,—,True,False,True,True,5,,2006.6,1978.8,2034.4,2062.2,failed: Fundamentals,LALPATHLAB Forecast — Price Target — Prediction for 2027 - TradingView,False
+2026-12-09,KRISHANA,5,DROP,—,True,False,True,True,5,,243.06,237.5,248.62,254.18,failed: Fundamentals,Krishana Phoschem's (NSE:KRISHANA) Earnings Are Weaker Than They Seem - Simply Wall St,False
