@@ -1,4 +1,6 @@
 date,ticker,score,verdict,sector,s1_trend,s2_fund,s3_risk,s4_news,fscore,delivery_pct,entry,stop,target_1r,target_2r,why,headline,diversified
-2026-12-09,SULA,5,DROP,—,False,False,False,True,5,,138.25,132.8,143.7,149.15,"failed: Trend & RS, Fundamentals, Risk",Sula Vineyards Shares Rally After New RTD Launch; Company Looks Beyond Its Core Premium Wine Business - Kotak Neo,False
-2026-12-09,LALPATHLAB,5,DROP,—,True,False,True,True,5,,2006.6,1978.8,2034.4,2062.2,failed: Fundamentals,LALPATHLAB Forecast — Price Target — Prediction for 2027 - TradingView,False
-2026-12-09,KRISHANA,5,DROP,—,True,False,True,True,5,,243.06,237.5,248.62,254.18,failed: Fundamentals,Krishana Phoschem's (NSE:KRISHANA) Earnings Are Weaker Than They Seem - Simply Wall St,False
+2026-12-12,APLLTD,5,TRUST,Healthcare,True,True,True,True,6.0,,1011.6,1005.3,1017.9,1024.2,cleared all 5 gates,APLLTD Forecast — Price Target — Prediction for 2027 - TradingView,True
+2026-12-12,MINDACORP,5,TRUST,Consumer Cyclical,True,True,True,True,7.0,,709.3,696.0,722.6,735.9,cleared all 5 gates,MINDACORP Forecast — Price Target — Prediction for 2027 - TradingView,True
+2026-12-12,BAJAJHLDNG,5,TRUST,Financial Services,True,True,True,True,,,11833.0,11369.0,12297.0,12761.0,cleared all 5 gates,Bajaj Holdings Q4 FY26 Result: Net profit rises 49%; firm special dividend of ₹50 per share - Upstox,True
+2026-12-12,NPST,5,DROP,Technology,True,True,False,True,2.0,,1769.8,1725.6,1814.0,1858.2,failed: Risk,Here's Why Network People Services Technologies (NSE:NPST) Has Caught The Eye Of Investors - Simply Wall St,False
+2026-12-12,SHREEJISPG,5,DROP,Industrials,True,False,True,True,5.0,,918.3,909.96,926.64,934.98,failed: Fundamentals,Solid Earnings May Not Tell The Whole Story For Shreeji Shipping Global (NSE:SHREEJISPG) - Simply Wall St,False
