@@ -1,2 +1,5 @@
 date,ticker,score,verdict,sector,s1_trend,s2_fund,s3_risk,s4_news,fscore,delivery_pct,entry,stop,target_1r,target_2r,why,headline,diversified
-2026-12-16,MBAPL,5,DROP,—,True,False,True,True,3,,193.07,189.01,197.13,201.19,failed: Fundamentals,Madhya Bharat Agro Products (NSE:MBAPL) Posted Healthy Earnings But There Are Some Other Factors To Be Aware Of - Simply Wall St,False
+2026-12-17,GLAXO,5,TRUST,Healthcare,True,True,True,True,6,,2857.8,2827.01,2888.59,2919.38,cleared all 5 gates,Earnings Not Telling The Story For GlaxoSmithKline Pharmaceuticals Limited (NSE:GLAXO) - Simply Wall St,True
+2026-12-17,MCX,5,TRUST,Financial Services,True,True,True,True,7,,3963.0,3907.0,4019.0,4075.0,cleared all 5 gates,"MCX vs NSE vs BSE shares comparison: Which exchange stock to buy for a better return? Experts' views, targets, stop-loss - Livemint",True
+2026-12-17,ALEMBICLTD,5,TRUST,Real Estate,True,True,True,True,7,,106.85,102.51,111.19,115.53,cleared all 5 gates,Alembic Ltd Share Price: Buy or Sell - Univest,True
+2026-12-17,ANANDRATHI,5,DROP,Financial Services,True,False,True,True,6,,2414.4,2397.2,2431.6,2448.8,failed: Fundamentals,"Anand Rathi Wealth Q2 FY27 Results: 22% Growth In Adjusted To ₹121.9 Crore, Declares ₹4 Interim Dividend - Kotak Neo",False
