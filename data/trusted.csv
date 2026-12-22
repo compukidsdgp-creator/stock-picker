@@ -1,3 +1,4 @@
 date,ticker,score,verdict,sector,s1_trend,s2_fund,s3_risk,s4_news,fscore,delivery_pct,entry,stop,target_1r,target_2r,why,headline,diversified
-2026-12-22,RACLGEAR,5,DROP,—,True,False,True,True,8,,1798.6,1748.3,1848.9,1899.2,failed: Fundamentals,There May Be Underlying Issues With The Quality Of RACL Geartech's (NSE:RACLGEAR) Earnings - Simply Wall St,False
-2026-12-22,ENGINERSIN,5,DROP,—,True,False,True,True,7,,303.4,295.25,311.55,319.7,failed: Fundamentals,"Engineers India Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",False
+2026-12-23,SOLARINDS,5,TRUST,Basic Materials,True,True,True,True,6,,19910.0,19585.0,20235.0,20560.0,cleared all 5 gates,SOLARINDS Forecast — Price Target — Prediction for 2027 - TradingView,True
+2026-12-23,ZENTEC,5,DROP,Industrials,True,False,True,True,6,,1916.7,1830.4,2003.0,2089.3,failed: Fundamentals,ZENTEC Forecast — Price Target — Prediction for 2027 - TradingView,False
+2026-12-23,ORCHPHARMA,5,DROP,Healthcare,True,False,True,True,4,,1081.3,1037.85,1124.75,1168.2,failed: Fundamentals,ORCHPHARMA Forecast — Price Target — Prediction for 2027 - TradingView,False

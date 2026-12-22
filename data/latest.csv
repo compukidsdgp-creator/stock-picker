@@ -1,305 +1,250 @@
 date,ticker,setups,catalyst,score,entry,stop,target_1r,target_2r,rr,rsi14,vol_x_avg,headline
-2026-12-22,RACLGEAR,S4,ERN,5,1798.6,1748.3,1848.9,1899.2,4.51,54.3,1.03,There May Be Underlying Issues With The Quality Of RACL Geartech's (NSE:RACLGEAR) Earnings - Simply Wall St
-2026-12-22,ENGINERSIN,S4,ERN,5,303.4,295.25,311.55,319.7,2.31,51.8,1.16,"Engineers India Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit"
-2026-12-22,WINDLAS,S3,ERN,4,895.3,886.6,904.0,912.7,12.3,37.9,2.54,Windlas Biotech uploads audio recording of Q2FY27 earnings call - scanx.trade
-2026-12-22,ICICIBANK,S2+S4,,4,1636.3,1630.1,1642.5,1648.7,7.87,54.1,0.65,"ICICI Bank Limited (ICICIBANK.NS) stock price, news, quote and history - Yahoo Finance Singapore"
-2026-12-22,INDIASHLTR,S3,NEWS,4,576.95,564.5,589.4,601.85,6.22,35.1,2.28,INDIASHLTR Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,DALMIASUG,S2+S4,ERN,4,521.2,515.29,527.11,533.02,6.21,55.7,0.28,Investors Can Find Comfort In Dalmia Bharat Sugar and Industries' (NSE:DALMIASUG) Earnings Quality - Webull
-2026-12-22,NAZARA,S3,NEWS,4,369.75,361.0,378.5,387.25,6.05,39.0,2.75,Kamath Associates-backed Nazara Tech promoters sell 93 lakh shares worth Rs 350 crore in bulk deals - The Economic Times
-2026-12-22,VIJAYA,S2+S4,NEWS,4,1573.2,1554.2,1592.2,1611.2,4.74,52.2,0.67,VIJAYA Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,SHRIRAMFIN,S3,NEWS,4,889.0,858.0,920.0,951.0,4.38,41.2,5.5,SHRIRAMFIN Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,KAPSTON,S4,NEWS,4,127.15,119.15,135.15,143.15,4.07,53.0,0.49,"From Nagarjuna to Ram Charan: Why Telugu film stars are buying shares of Rs 2,200-crore Kapston Services - Moneycontrol.com"
-2026-12-22,PSPPROJECT,S3,NEWS,4,726.15,704.1,748.2,770.25,3.52,41.7,3.23,PSPPROJECT Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,BANCOINDIA,S4,NEWS,4,722.9,689.15,756.65,790.4,3.29,55.3,0.16,BANCOINDIA Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,SHARDAMOTR,S2+S4,ERN,4,1113.6,1091.37,1135.83,1158.05,3.19,58.7,0.29,We Think That There Are Some Issues For Sharda Motor Industries (NSE:SHARDAMOTR) Beyond Its Promising Earnings - Simply Wall St
-2026-12-22,CAPACITE,S3,EXP,4,162.12,156.01,168.23,174.34,3.09,45.1,3.92,Capacite Infraprojects shares jump 4.6% as firm secures ₹369 crore construction order from Chennai Metro Rail - Upstox
-2026-12-22,PARAS,S4,,4,1487.4,1434.0,1540.8,1594.2,2.84,58.8,0.26,
-2026-12-22,GSFC,S3,NEWS,4,133.48,130.82,136.14,138.8,2.81,39.7,2.62,GSFC Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,AIIL,S3,EXP,4,516.4,496.1,536.7,557.0,2.77,38.0,3.13,Authum Investment & Infrastructure Ltd. Share Price Live Today - CNBC TV18
-2026-12-22,GICRE,S3,NEWS,4,330.2,324.3,336.1,342.0,2.76,45.9,2.7,"NSE Files for ₹30,000 Crore IPO; SBI and GIC Re among Key Selling Shareholders - Moneylife"
-2026-12-22,IGIL,S4,ERN,4,460.6,443.1,478.1,495.6,2.67,53.5,0.54,Q2 result impact: IGIL shares hit 10% upper circuit; PAT up 43% to ₹185 cr - Business Standard
-2026-12-22,MOBIKWIK,S4,ERN,4,220.34,212.7,227.98,235.62,2.51,52.6,0.18,MobiKwik Q2 FY27 Results: Record ₹11.8 Crore Profit; Shares Rise 6% on Strong Payments Growth - Kotak Neo
-2026-12-22,BECTORFOOD,S4,NEWS,4,223.31,212.73,233.89,244.47,2.38,53.6,0.53,BECTORFOOD Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,PINELABS,S3,EXP,4,163.34,156.9,169.78,176.22,2.32,46.7,2.12,Pine Labs And CAMS Shares Rally As RBI Expands Account Aggregator Interoperability - Kotak Neo
-2026-12-22,PDSL,S4,NEWS,4,456.9,433.05,480.75,504.6,2.27,56.3,0.94,PDSL Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,BAJAJHLDNG,S4,EXP,4,11838.0,11369.0,12307.0,12776.0,2.26,53.0,0.77,Bajaj Holdings & Investment Ltd. Share Price Today - Bajaj Holdings & Investment Ltd. Stock Price Live NSE/BSE - CNBC TV18
-2026-12-22,ITDC,S3,ERN,4,642.6,614.7,670.5,698.4,2.05,47.7,15.68,India Tourism Development's (NSE:ITDC) Profits Appear To Have Quality Issues - Simply Wall St
-2026-12-22,SIEMENS,S4,ERN,4,3757.3,3601.1,3913.5,4069.7,1.97,57.9,1.08,"Siemens Energy India shares rise over 5% after Q4 results beat estimates; Jefferies, Nuvama cut target pri - The Economic Times"
-2026-12-22,NAUKRI,S4,ERN,4,1240.4,1202.1,1278.7,1317.0,1.72,51.3,1.52,Naukri shares pare early gains after reporting steady growth in Q2 billings growth - Upstox
-2026-12-22,TIMETECHNO,S4,NEWS,4,199.74,188.66,210.82,221.9,1.7,53.3,1.53,TIMETECHNO Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,SBIN,S4,ERN,4,1112.0,1070.7,1153.3,1194.6,1.69,52.7,1.17,Why SBI shares fell sharply after Q2 - CNBC TV18
-2026-12-22,KIMS,S4,NEWS,4,763.0,736.25,789.75,816.5,1.68,52.7,1.05,KIMS Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,DLF,S4,ERN,4,793.0,778.1,807.9,822.8,1.54,55.1,2.14,"DLF Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit"
-2026-12-22,MODIS,S3+S4,,4,441.05,414.4,467.7,494.35,1.46,55.3,2.09,Godfrey Phillips shares rally 9% on Lalit Modi-Bina Modi reconciliation - Business Standard
-2026-12-22,KMEW,S4,NEWS,4,710.95,680.45,741.45,771.95,1.41,54.7,1.74,KMEW Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,BAJFINANCE,S4,ERN,4,1088.0,1043.6,1132.4,1176.8,1.35,53.0,1.26,"Bajaj Finance Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit"
-2026-12-22,BANKINDIA,S4,ERN,4,171.99,162.7,181.28,190.57,1.29,58.3,1.29,"Central Bank of India Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit"
-2026-12-22,ACUTAAS,S4,ERN,4,4253.6,4152.61,4354.59,4455.58,1.27,61.8,1.13,Acutaas Chemicals rallies 13%; hits record high on strong Q2 results - Business Standard
-2026-12-22,UNIONBANK,S4,ERN,4,206.5,194.55,218.45,230.4,1.11,52.1,1.06,"Union Bank shares jump 5% as Q2 PAT rises 30% YoY, asset quality improves - Business Standard"
-2026-12-22,CHOICEIN,S4,NEWS,4,390.75,379.05,402.45,414.15,1.0,61.2,1.23,Choice International shares surge on announcing partnership with South Korean financial institution - Upstox
-2026-12-22,MANCREDIT,S4,,4,295.85,261.1,330.6,365.35,0.95,61.9,1.39,Mangal Credit Fincorp NCD Allotment Rs 50 Crore December 2026 - Kalkine India
-2026-12-22,INDIANB,S4,,4,927.35,887.6,967.1,1006.85,0.93,54.6,1.12,"NSE - National Stock Exchange of India Ltd: Live Share/Stock Market News & Updates, Quotes- Nseindia.com - NSE India"
-2026-12-22,LENSKART,S3+S4,NEWS,4,729.3,704.5,754.1,778.9,0.92,57.3,2.34,Lenskart Shares in Focus After 0.7% Equity Changes Hands at ₹710 per Share in a Block Deal Worth ₹901 Crore - Kotak Neo
-2026-12-22,M&M,S4,ERN,4,3462.0,3337.3,3586.7,3711.4,0.87,57.5,1.02,"Mahindra & Mahindra Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit"
-2026-12-22,GABRIEL,S3+S4,ERN,4,1520.7,1432.0,1609.4,1698.1,0.85,56.1,2.18,"Gabriel India Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit"
-2026-12-22,TATACAP,S4,NEWS,4,343.45,329.5,357.4,371.35,0.82,54.8,5.53,"Tata Capital trades below IPO price; should you buy, sell or hold stock? - Business Standard"
-2026-12-22,CPPLUS,S4,ERN,4,4435.8,4123.0,4748.6,5061.4,0.79,58.8,1.32,"Aditya Infotech Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit"
-2026-12-22,ARTEMISMED,S4,NEWS,4,339.65,319.8,359.5,379.35,0.77,55.7,1.18,ARTEMISMED Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,SUDARSCHEM,S3,,4,1133.6,1078.9,1188.3,1243.0,0.76,55.1,3.33,
-2026-12-22,SPMLINFRA,S3,,4,148.65,134.16,163.14,177.63,0.68,58.3,17.4,
-2026-12-22,YATHARTH,S3,NEWS,4,1131.2,1073.3,1189.1,1247.0,0.65,62.5,2.26,YATHARTH Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,GRANULES,S1+S3+S4,ERN,4,872.05,820.15,923.95,975.85,0.62,61.6,3.21,Granules India shares surge over 3% after net profit surges 59% in June quarter - Upstox
-2026-12-22,JARO,S3,EXP,4,420.9,377.05,464.75,508.6,0.61,65.1,18.63,"Jaro Inst promoter acquires 1,500 shares in open market - scanx.trade"
-2026-12-22,360ONE,S4,NEWS,4,1265.0,1209.0,1321.0,1377.0,0.57,60.2,2.41,360 One Wam share price jumps 4% today on appointment of new CEO | Should you buy or sell? - Livemint
-2026-12-22,PVRINOX,S4,NEWS,4,1712.7,1633.8,1791.6,1870.5,0.54,58.8,1.36,PVR Inox shares rally 4% to hit near 26-month high as CRISIL upgrades outlook to positive - Moneycontrol.com
-2026-12-22,RBLBANK,S3,NEWS,4,418.25,403.85,432.65,447.05,0.53,62.1,2.03,RBLBANK Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,INDSWFTLAB,S3,ERN,4,341.05,304.05,378.05,415.05,0.51,54.3,2.35,Earnings Troubles May Signal Larger Issues for Ind-Swift Laboratories (NSE:INDSWFTLAB) Shareholders - Simply Wall St
-2026-12-22,SHRIPISTON,S3,ERN,4,4586.1,4104.0,5068.2,5550.3,0.5,60.0,2.2,"SPR Auto Technologies Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit"
-2026-12-22,RELIGARE,S3,EXP,4,228.92,215.32,242.52,256.12,0.46,57.5,2.57,"Ashish Dhawan buys 1.11% stake in Religare; Hero MotoCorp picks up Rs 1,758 crore Ather shares - Moneycontrol.com"
-2026-12-22,ALEMBICLTD,S4,NEWS,4,109.24,102.51,115.97,122.7,0.45,57.4,1.19,Alembic Ltd Share Price: Buy or Sell - Univest
-2026-12-22,AEROFLEX,S3,EXP,4,501.15,452.75,549.55,597.95,0.38,55.1,2.27,Aeroflex Industries shares rally 10% to 52-week high as board approves capacity expansion plan; check details - Upstox
-2026-12-22,FACT,S3,,4,815.65,771.0,860.3,904.95,0.37,61.5,3.13,"NSE, Mahanadi to Zetwerk: $103 billion IPO lock-in expiry hits 142 stocks by March 2027 - The Financial Express"
-2026-12-22,CEMPRO,S3,NEWS,4,1392.8,1213.1,1572.5,1752.2,0.36,62.8,4.58,CEMPRO Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,PARADEEP,S3,ERN,4,156.22,136.0,176.44,196.66,0.36,68.5,2.58,Paradeep Phosphates Q3 FY26 Results & Investor Presentation Under Regulation 30 - scanx.trade
-2026-12-22,BBOX,S3,NEWS,4,1101.55,911.0,1292.1,1482.65,0.33,65.3,4.37,BBOX Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,PTCIL,S3+S4,ERN,4,26570.0,22380.0,30760.0,34950.0,0.32,60.8,2.03,"PTC Industries Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit"
-2026-12-22,ACE,S1+S3,EXP,4,1380.9,1292.2,1469.6,1558.3,0.29,72.5,2.54,Action Construction Equipment shares gain 3% after Defence Ministry order win - Moneycontrol.com
-2026-12-22,ANANDRATHI,S1+S3,ERN,4,2540.0,2379.7,2700.3,2860.6,0.27,76.6,2.56,"NSE Share Price Gains After Anand Rathi Initiates 'Buy', Sees 15% Upside Potential - NDTV Profit"
-2026-12-22,AVTNPL,S1,,4,111.5,103.01,119.99,128.48,0.27,65.8,1.5,AVT Natural Products NSE:AVTNPL Volume Spurt Clarification - Kalkine India
-2026-12-22,ASTRAMICRO,S4,NEWS,4,1795.6,1665.0,1926.2,2056.8,0.26,59.6,1.8,ASTRAMICRO Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,CEIGALL,S3+S4,ERN,4,387.0,365.8,408.2,429.4,0.26,53.9,2.19,"Ceigall India Stock: Session Move, Earnings and Momentum Readings - Kalkine India"
-2026-12-22,KRSNAA,S3,NEWS,4,584.85,498.0,671.7,758.55,0.26,69.0,18.66,KRSNAA Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,NATCOPHARM,S3,ERN,4,881.65,805.0,958.3,1034.95,0.25,71.0,6.29,NATCO Pharma's (NSE:NATCOPHARM) Problems Go Beyond Weak Profit - Simply Wall St
-2026-12-22,AEROENTER,S4,ERN,4,135.04,124.16,145.92,156.8,0.23,59.1,1.94,Impressive Earnings May Not Tell The Whole Story For Aeroflex Enterprises (NSE:AEROENTER) - Simply Wall St
-2026-12-22,UNICHEMLAB,S3,EXP,4,576.3,459.1,693.5,810.7,0.23,74.8,10.46,Unichem Laboratories (NSE:UNICHEMLAB) Receives USFDA Voluntary Action Initiated Status for Goa Facility - Kalkine Media
-2026-12-22,SCPL,S1+S3,,4,789.85,720.05,859.65,929.45,0.22,74.6,3.29,SCPL Share Price Today - Sheetal Cool Products Stock Analysis - Equitypandit
-2026-12-22,UNIMECH,S3,NEWS,4,2006.9,1778.8,2235.0,2463.1,0.21,61.1,2.42,"Unimech Aerospace hits 52-week high, gains 4%; MOFSL reiterates BUY rating - Business Standard"
-2026-12-22,ATHERENERG,S1,ERN,4,2200.1,1916.5,2483.7,2767.3,0.19,73.5,1.71,"Ather Energy Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit"
-2026-12-22,HONASA,S1+S3,EXP,4,572.3,522.6,622.0,671.7,0.18,66.7,2.22,Peak XV Partners Investments VI Sold 25.9 Million Shares In Honasa Consumer Via Block Deal On NSE At 512.06 Rupeesper Share - Exchange Data - TradingView
-2026-12-22,ASTERDM,S3,ERN,4,880.0,754.1,1005.9,1131.8,0.17,72.8,3.4,"Aster DM Quality Care shares soar 8% as Q2 PAT grows 34% YoY, patient volume surges 12% to 2.2 million - Upstox"
-2026-12-22,MEDANTA,S1+S3,EXP,4,1596.2,1452.8,1739.6,1883.0,0.17,68.7,3.01,Temasek subsidiary sells Rs 930 crore worth of Medanta shares; Carlyle offloads over 7% stake in Piramal... - Moneycontrol.com
-2026-12-22,BALKRISIND,S4,ERN,4,2435.0,2292.1,2577.9,2720.8,0.16,61.8,1.22,We Think That There Are More Issues For Balkrishna Industries (NSE:BALKRISIND) Than Just Sluggish Earnings - Simply Wall St
-2026-12-22,RUBICON,S1,ERN,4,2191.0,1930.5,2451.5,2712.0,0.16,79.6,1.4,"Rubicon Research jumps 15% to hit 52-week high on Q4 results, dividend news - Business Standard"
-2026-12-22,ALKEM,S3,NEWS,4,5392.5,5058.0,5727.0,6061.5,0.15,63.7,2.65,Alkem Laboratories And Gallantt Ispat Shares See Rs 428.7 Crore In Block Deals On NSE - Kotak Neo
-2026-12-22,DOMS,S1+S3,NEWS,4,2518.4,2227.6,2809.2,3100.0,0.15,72.4,4.57,"Devyani Intl, DOMS Industries shares: Top 2 stocks to buy in near term; check target price, stop loss by Nagaraj Shetti - Livemint"
-2026-12-22,EUREKAFORB,S1,ERN,4,414.45,378.35,450.55,486.65,0.15,65.2,1.77,There May Be Some Bright Spots In Eureka Forbes' (NSE:EUREKAFORB) Earnings - Simply Wall St
-2026-12-22,AAREYDRUGS,S3,ERN,4,119.89,100.62,139.16,158.43,0.14,60.9,2.36,Aarey Drugs AAREYDRUGS Q2 FY27 Unaudited Results - Kalkine India
-2026-12-22,ALIVUS,S4,NEWS,4,1449.4,1374.2,1524.6,1599.8,0.14,57.9,1.28,SoftBank Group Sells 2.72 crore Lenskart shares; Alivus Life Sciences Promoter Offloads 2.31% Holding - Kotak Neo
-2026-12-22,PARAGMILK,S3,NEWS,4,393.0,346.5,439.5,486.0,0.14,67.0,4.85,"Parag Milk Foods shares rise 17% in 3 sessions; should you buy, sell or hold? - Moneycontrol.com"
-2026-12-22,SHAILY,S1+S3,NEWS,4,3799.5,3378.7,4220.3,4641.1,0.14,71.1,2.65,"Shaily Engg Plastics Target Share Price, Shaily Engg Plastics Share Price Forecast - The Economic Times"
-2026-12-22,AETHER,S1,EXP,4,2015.6,1848.0,2183.2,2350.8,0.13,68.8,1.55,Aether Industries to Hold 50.1% Stake in BASF JV for Light Stabilisers; Gujarat Plant to Start in 2028 - Kotak Neo
-2026-12-22,SAFARI,S1,ERN,4,1742.4,1490.8,1994.0,2245.6,0.13,76.8,1.67,"Safari Industries (India) Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit"
-2026-12-22,AKUMS,S1,NEWS,4,937.55,850.3,1024.8,1112.04,0.12,73.8,1.7,AKUMS Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,ISGEC,S3,EXP,4,1032.9,940.1,1125.7,1218.5,0.12,62.3,2.11,Isgec Heavy Engineering NSE:ISGEC Investor Meet December 2026 - Kalkine India
-2026-12-22,HUBTOWN,S1,NEWS,4,278.54,220.51,336.57,394.6,0.11,80.3,1.34,"Hubtown gets BSE, NSE trading approval for 2.73 crore QIP shares - scanx.trade"
-2026-12-22,SHREEJISPG,S1+S3,EXP,4,958.3,863.0,1053.6,1148.9,0.11,67.9,2.35,"Shreeji Shipping promoters sell 30 lakh shares in OFS, stake drops to 86% - scanx.trade"
-2026-12-22,BLSE,S1+S3,NEWS,4,191.61,147.1,236.12,280.63,0.1,86.4,11.89,BLS E-Services Share Price Target 2026 Analyst Forecast - Univest
-2026-12-22,CGCL,S1,NEWS,4,257.74,212.05,303.43,349.12,0.09,67.1,1.55,CGCL Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,COROMANDEL,S3,,4,2120.0,1952.0,2288.0,2456.0,0.09,65.6,2.82,
-2026-12-22,BLS,S1+S3,ERN,4,290.2,227.92,352.48,414.76,0.08,83.1,4.39,"BLS Polymers Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit"
-2026-12-22,AEGISLOG,S1,NEWS,4,1468.6,1334.7,1602.5,1736.4,0.07,67.0,1.52,AEGISLOG Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,NYKAA,S1,ERN,4,385.0,357.4,412.6,440.2,0.07,63.2,1.3,"Stock Picks Today: NSE, SBI, BSE, Nykaa, IndusInd Bank And More On Brokerages' Radar - NDTV Profit"
-2026-12-22,URBANCO,S1+S3,ERN,4,206.25,185.42,227.08,247.91,0.07,70.6,2.38,Urban Company shares fall over 9% intraday as Q2 net loss widens to ₹182.4 crore - Upstox
-2026-12-22,GROWW,S1+S3,EXP,4,246.12,230.31,261.93,277.74,0.06,71.8,2.05,Groww Share Price Hits Fresh Record High of ₹246.90; Company Plans ₹100 Crore Investment in GIFT City Subsidiary - Kotak Neo
-2026-12-22,KIRLPNU,S1+S3,NEWS,4,749.1,619.6,878.6,1008.1,0.06,75.1,2.14,Is It Smart To Buy Kirloskar Pneumatic Company Limited (NSE:KIRLPNU) Before It Goes Ex-Dividend? - Simply Wall St
-2026-12-22,GRAPHITE,S1+S3,EXP,4,868.35,770.7,966.0,1063.65,0.05,66.6,6.84,HEG Ltd shares list at 25% premium after graphite business demerger - Business Standard
-2026-12-22,JUBLPHARMA,S1,NEWS,4,1186.05,949.0,1423.1,1660.15,0.05,79.2,1.07,JUBLPHARMA Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,POLYMED,S1+S3,NEWS,4,1834.2,1525.1,2143.3,2452.4,0.05,73.7,4.21,POLYMED Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,PROTEAN,S3,NEWS,4,738.25,636.2,840.3,942.35,0.05,65.1,5.16,PROTEAN Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,RUSTOMJEE,S1+S3,EXP,4,413.0,363.0,463.0,513.0,0.05,68.0,8.93,Rustomjee Promoters to Sell ₹252 Cr Stake via OFS - Kotak Neo
-2026-12-22,THELEELA,S1,ERN,4,793.1,691.2,895.0,996.9,0.05,78.8,1.24,"This hotel Q1 profit soared 460%; stock hit new high, up 11% in two days - Business Standard"
-2026-12-22,CIPLA,S1+S3,NEWS,4,1589.5,1468.0,1711.0,1832.5,0.04,78.4,2.28,Sun Pharma and Cipla Shares Jump Over 4.5% Each as India-US Trade Deal Eases Pharma Tariff Concerns - Kotak Neo
-2026-12-22,PGIL,S1,ERN,4,1697.5,1503.6,1891.4,2085.3,0.04,78.0,1.13,"Pearl Global Industries (NSE:PGIL) Q2 FY27: Revenue Up 37%, PAT Up 75%, Interim Dividend - Kalkine India"
-2026-12-22,ARVIND,S1,EXP,4,565.3,493.0,637.6,709.9,0.03,68.0,1.11,Pros and Cons of Investing in Arvind Share - Univest
-2026-12-22,BSE,S1+S3,NEWS,4,4317.1,3923.0,4711.2,5105.3,0.03,67.2,3.93,"NSE vs BSE: Which exchange stock to buy after sharp rally, brokerage upgrades and fee changes? Experts decode, target - Livemint"
-2026-12-22,BIOCON,S1+S3,ERN,4,435.0,374.9,495.1,555.2,0.02,82.4,2.63,Biocon share price rises nearly 6% despite 52% dip in Q2 profit - Business Standard
-2026-12-22,CENTUM,S1+S3,EXP,4,5264.5,4025.8,6503.2,7741.9,0.02,72.1,2.19,Here's Why Centum Electronics (NSE:CENTUM) Has Caught The Eye Of Investors - Simply Wall St
-2026-12-22,SOLARA,S1+S3,ERN,4,796.55,603.25,989.85,1183.15,0.02,77.6,2.81,Solara Active Pharma share price zooms 16% on Q2 turnaround; H1 net up 103x - Business Standard
-2026-12-22,SUNPHARMA,S1+S3,ERN,4,2170.8,1883.7,2457.9,2745.0,0.02,78.2,3.05,"Sun Pharmaceutical Industries Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit"
-2026-12-22,GCSL,S1,,4,914.75,855.2,974.3,1033.85,0.01,84.7,1.28,GCSL Share Price Today - Gretex Corporate Services on NSE/BSE - scanx.trade
-2026-12-22,BANKBARODA,S1,ERN,4,303.0,284.75,321.25,339.5,0.0,67.1,1.31,"Bank of Baroda Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit"
-2026-12-22,BOSCHLTD,S1,NEWS,4,59100.0,53850.0,64350.0,69600.0,0.0,81.5,1.37,Bosch Limited BOSCHLTD 3:1 Bonus Share Approval Dec 2026 - Kalkine India
-2026-12-22,INDUSINDBK,S1,NEWS,4,1015.45,919.0,1111.9,1208.35,0.0,65.1,1.6,INDUSINDBK Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,LUPIN,S1,NEWS,4,2285.0,2080.0,2490.0,2695.0,0.0,74.1,1.93,Lupin shares soar over 5% on securing US FDA approval for launch of Sitagliptin Tablets in USA - Upstox
-2026-12-22,MANAKSTEEL,S1,NEWS,4,179.85,140.17,219.53,259.21,0.0,79.1,1.97,Here's What To Make Of Manaksia Steels' (NSE:MANAKSTEEL) Decelerating Rates Of Return - Simply Wall St
-2026-12-22,MARICO,S1,ERN,4,972.0,923.2,1020.8,1069.6,0.0,65.9,1.25,"Marico shares spurt 6% on robust Q2 earnings, positive revision in guidance - Business Standard"
-2026-12-22,SETL,S1+S3,ERN,4,551.85,391.0,712.7,873.55,0.0,82.0,3.8,Multibagger Stock Reports 62% Revenue Growth in Q2 FY27 as GScale Commercial Ramp Nears; Receives Significant CDMO Orders with Strong Future Visibility - Dalal Street Investment Journal
-2026-12-22,TTKHLTCARE,S4,ERN,3,1046.3,1035.1,1057.5,1068.7,8.19,51.9,0.22,TTK Healthcare's (NSE:TTKHLTCARE) Problems Go Beyond Weak Profit - Simply Wall St
-2026-12-22,ARVSMART,S2+S4,NEWS,3,660.6,651.3,669.9,679.2,5.78,53.5,0.21,News Flash: Analysts Just Made A Captivating Upgrade To Their Arvind SmartSpaces Limited (NSE:ARVSMART) Forecasts - Simply Wall St
-2026-12-22,SPORTKING,S4,,3,243.45,235.1,251.8,260.15,3.49,53.0,0.13,
-2026-12-22,DOLPHIN,S3,,3,559.45,521.0,597.9,636.35,3.34,37.7,3.7,DOLPHIN Stock Price and Chart — NSE:DOLPHIN - TradingView
-2026-12-22,SKMEGGPROD,S4,ERN,3,239.6,232.41,246.79,253.98,3.3,55.9,0.11,Impressive Earnings May Not Tell The Whole Story For SKM Egg Products Export (India) (NSE:SKMEGGPROD) - Simply Wall St
-2026-12-22,KOLTEPATIL,S4,ERN,3,473.6,456.0,491.2,508.8,2.97,53.9,0.08,Kolte-Patil Developers KOLTEPATIL Trading Window Closure Q3 FY27 - Kalkine India
-2026-12-22,KABRAEXTRU,S4,NEWS,3,775.65,750.05,801.25,826.85,2.9,52.4,0.66,Kabra Extrusiontechnik (NSE:KABRAEXTRU) Receives In-Principle Approval from BSE and NSE to List 37.6 Lakh Preferential Shares - Kalkine Media
-2026-12-22,GAIL,S2,ERN,3,189.53,184.66,194.4,199.27,2.77,49.7,0.82,"GAIL (India) Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit"
-2026-12-22,KNAGRI,S2+S4,EXP,3,241.03,234.73,247.33,253.63,2.69,58.2,0.22,KN Agri Resources Limited (NSE:KNAGRI) Plans Africa Agri Processing Facility - Kalkine India
-2026-12-22,ABCAPITAL,S2,NEWS,3,409.35,402.25,416.45,423.55,2.55,50.8,0.74,ABCAPITAL Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,LFIC,S3,,3,100.66,95.0,106.32,111.98,2.54,36.9,6.91,LAKSHMI FIN IND CORP LTD Share Price - Live NSE: LFIC Stock Price & Chart - Upstox
-2026-12-22,VADILALIND,S4,EXP,3,7369.0,7100.0,7638.0,7907.0,2.53,54.2,0.35,Is Vadilal Industries (NSE:VADILALIND) A Risky Investment? - Simply Wall St
-2026-12-22,BOROLTD,S4,NEWS,3,317.45,308.65,326.25,335.05,2.4,53.1,0.39,BOROLTD Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,JMA,S2+S4,NEWS,3,107.7,104.55,110.85,114.0,2.28,58.5,0.3,"JMA Buyback: 12,59,754 Shares Extinguished by Jullundur Motor Agency - Kalkine India"
-2026-12-22,WORTHPERI,S3,,3,142.17,135.61,148.73,155.29,2.2,43.5,10.02,
-2026-12-22,MOTHERSON,S2,NEWS,3,166.17,162.02,170.32,174.47,2.12,50.4,0.78,Samvardhana Motherson Share Price: IMI and Akebono Deals - Univest
-2026-12-22,NDLVENTURE,S4,ERN,3,121.68,112.6,130.76,139.84,2.09,55.5,0.28,"NDL Ventures Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit"
-2026-12-22,DRREDDY,S2,ERN,3,1385.7,1353.4,1418.0,1450.3,2.06,51.5,0.93,"Dr Reddy's shares jump despite 36% Q2 profit fall: Buy, sell or hold? What Nomura, Citi and others say - Moneycontrol.com"
-2026-12-22,GLAND,S2,NEWS,3,3349.5,3260.0,3439.0,3528.5,2.06,51.8,0.84,Gland Pharma shares hit 52-week high; jump 7% despite market sell-off | Will rally continue after 93% YTD rise? - Livemint
-2026-12-22,ABBOTINDIA,S3,NEWS,3,27120.0,26355.0,27885.0,28650.0,1.96,51.0,2.12,ABBOTINDIA Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,SOLARINDS,S4,NEWS,3,19990.0,19585.0,20395.0,20800.0,1.91,54.5,0.86,SOLARINDS Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,HONAUT,S3,NEWS,3,28880.0,28030.0,29730.0,30580.0,1.9,42.0,2.4,HONAUT Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,CELLO,S3,NEWS,3,354.55,336.0,373.1,391.65,1.78,47.1,2.44,CELLO Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,HIKAL,S4,ERN,3,238.21,221.92,254.5,270.79,1.74,55.2,0.14,"Hikal Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit"
-2026-12-22,ZOTA,S3,,3,1325.9,1277.0,1374.8,1423.7,1.72,49.6,4.21,Zota Healthcare Ltd. Share Price Today - Zota Healthcare Ltd. Stock Price Live NSE/BSE - CNBC TV18
-2026-12-22,ITCHOTELS,S2,NEWS,3,199.94,195.6,204.28,208.62,1.71,62.8,0.43,"ITC Hotels shares surge 6.5% after Rs 2,367-crore block deal; BAT likely exits, ITC gains - Moneycontrol.com"
-2026-12-22,TATACOMM,S4,,3,1790.8,1721.0,1860.6,1930.4,1.69,53.4,0.92,TATACOMM Share Price Today - Tata Communications on NSE/BSE - scanx.trade
-2026-12-22,MSTCLTD,S3,ERN,3,628.7,589.7,667.7,706.7,1.67,47.4,3.54,MSTC Ltd (NSE: MSTCLTD): Record Q1 Profit and FY26 Dividends - Kalkine India
-2026-12-22,PIRAMALFIN,S3,NEWS,3,1837.7,1699.9,1975.5,2113.3,1.67,45.8,5.04,PIRAMALFIN Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,MOLDTKPAC,S3,NEWS,3,318.2,296.4,340.0,361.8,1.64,47.6,3.34,MOLDTKPAC Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,CDSL,S2+S4,NEWS,3,1416.3,1357.0,1475.6,1534.9,1.6,52.4,0.71,CDSL Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,CYIENTDLM,S4,ERN,3,855.7,821.3,890.1,924.5,1.6,52.8,0.89,Cyient DLM shares crash 13% despite Q2 profit rise - BusinessLine
-2026-12-22,GVT&D,S4,ERN,3,4237.0,4058.8,4415.2,4593.4,1.58,50.5,0.63,"GE Vernova T&D India Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit"
-2026-12-22,ALICON,S4,ERN,3,1020.65,960.5,1080.8,1140.95,1.52,55.7,0.5,"Alicon Castalloy Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit"
-2026-12-22,GAEL,S3,EXP,3,135.31,126.7,143.92,152.53,1.51,43.9,2.67,Here's Why Gujarat Ambuja Exports (NSE:GAEL) Has Caught The Eye Of Investors - Simply Wall St
-2026-12-22,EIHOTEL,S2,,3,362.85,342.35,383.35,403.85,1.49,62.9,0.26,EIH Limited Share Price - Live NSE: EIHOTEL Stock Price & Chart - Upstox
-2026-12-22,NIACL,S3,ERN,3,143.82,136.73,150.91,158.0,1.49,40.8,2.05,NIACL sees profit booking after rallying 45% in 8 sessions as NSE files IPO DRHP - Moneycontrol.com
-2026-12-22,WOCKPHARMA,S4,ERN,3,2370.4,2206.9,2533.9,2697.4,1.38,58.3,0.95,Wockhardt's (NSE:WOCKPHARMA) Strong Earnings Are Of Good Quality - Simply Wall St
-2026-12-22,SSWL,S4,ERN,3,474.65,415.5,533.8,592.95,1.36,51.8,0.81,"Steel Strips Wheels shares surge most in over a month, hit 52-week high after profit surges 209% in Q2 - Upstox"
-2026-12-22,SIGMAADV,S4,ERN,3,1010.5,953.5,1067.5,1124.5,1.34,55.0,0.68,We Don’t Think Sigma Advanced Systems' (NSE:SIGMAADV) Earnings Should Make Shareholders Too Comfortable - Simply Wall St
-2026-12-22,SALZERELEC,S3,EXP,3,512.2,483.6,540.8,569.4,1.31,51.2,3.33,Individual investors among Salzer Electronics Limited's (NSE:SALZERELEC) largest stockholders and were hit after last week's 11% price drop - Simply Wall St
-2026-12-22,WELSPUNLIV,S2,NEWS,3,290.9,281.15,300.65,310.4,1.23,61.9,0.3,WELSPUNLIV Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,SMSPHARMA,S2+S4,ERN,3,492.2,470.4,514.0,535.8,1.22,52.6,0.65,SMS Pharmaceuticals' (NSE:SMSPHARMA) Earnings Are Of Questionable Quality - Simply Wall St
-2026-12-22,BHARATFORG,S4,NEWS,3,1914.4,1803.0,2025.8,2137.2,1.21,57.6,0.63,BHARATFORG Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,MBAPL,S2+S4,ERN,3,194.7,188.66,200.74,206.78,1.21,56.0,0.57,Madhya Bharat Agro Products (NSE:MBAPL) Posted Healthy Earnings But There Are Some Other Factors To Be Aware Of - Simply Wall St
-2026-12-22,LODHA,S4,NEWS,3,1230.0,1147.5,1312.5,1395.0,1.19,54.3,0.83,LODHA Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,AGARWALEYE,S2+S4,ERN,3,578.45,544.8,612.1,645.75,1.18,60.0,0.34,Dr. Agarwal's Health Care Limited Just Beat Earnings Expectations: Here's What Analysts Think Will Happen Next - Simply Wall St
-2026-12-22,BEML,S2+S4,ERN,3,2417.5,2256.1,2578.9,2740.3,1.17,61.7,0.65,BEML Shares Jump 17% to 52-Week High as FY27 Revenue Growth Guidance Raised Above 35% - Kotak Neo
-2026-12-22,LMW,S2+S4,ERN,3,18549.0,17777.0,19321.0,20093.0,1.17,57.1,0.8,"Jyoti CNC vs LMW Share: Q2 Profit, P/E, ROE and Returns - Univest"
-2026-12-22,RCF,S3,ERN,3,100.87,96.4,105.34,109.81,1.17,48.3,9.56,"Rashtriya Chemicals & Fertilizers Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit"
-2026-12-22,JSWSTEEL,S2+S4,ERN,3,1325.4,1295.1,1355.7,1386.0,1.16,53.0,0.77,JSW Steel JSWSTEEL ESOP Postal Ballot Results December 2026 - Kalkine India
-2026-12-22,METROBRAND,S3,NEWS,3,826.75,797.3,856.2,885.65,1.13,50.6,6.81,METROBRAND Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,AARTIDRUGS,S2+S4,ERN,3,530.6,495.0,566.2,601.8,1.1,60.4,0.46,"Aarti Drugs Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit"
-2026-12-22,KRISHANA,S2+S4,ERN,3,245.37,235.0,255.74,266.11,1.08,55.7,0.4,Krishana Phoschem's (NSE:KRISHANA) Earnings Are Weaker Than They Seem - Simply Wall St
-2026-12-22,DIVISLAB,S2,,3,12655.0,12295.7,13014.3,13373.6,1.07,65.7,0.8,
-2026-12-22,PNB,S2+S4,ERN,3,148.7,141.62,155.78,162.86,1.07,57.0,0.96,"Punjab National Bank Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit"
-2026-12-22,ROSSTECH,S2+S4,ERN,3,1640.6,1522.4,1758.8,1877.0,1.07,56.5,0.37,Rossell Techsys' (NSE:ROSSTECH) Solid Earnings May Rest On Weak Foundations - Simply Wall St
-2026-12-22,ANTHEM,S2,EXP,3,1053.9,1001.4,1106.4,1158.9,1.05,62.3,0.44,"Anthem Biosciences shares fall up to 9% as 3.4% stake changes hands in Rs 1,934-crore block deals - Moneycontrol.com"
-2026-12-22,NLCINDIA,S3,NEWS,3,229.78,214.77,244.79,259.8,1.05,49.8,3.67,NLCINDIA Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,VSTIND,S3,NEWS,3,191.88,183.2,200.56,209.24,1.04,49.9,2.85,Don't Buy VST Industries Limited (NSE:VSTIND) For Its Next Dividend Without Doing These Checks - Webull
-2026-12-22,FINEORG,S2,NEWS,3,6406.0,6091.5,6720.5,7035.0,1.02,66.1,0.68,FINEORG Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,INDHOTEL,S2+S4,NEWS,3,904.7,875.15,934.25,963.8,0.99,55.3,0.95,INDHOTEL Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,KOTAKBANK,S2+S4,EXP,3,520.85,504.5,537.2,553.55,0.99,61.3,0.94,Weekly Recap: Top-five banking pick and mutual fund stake reduction - TradingView
-2026-12-22,SHIVAUM,S3+S4,NEWS,3,554.5,544.95,564.05,573.6,0.99,57.5,2.54,"Shiv Aum Steels Share Price Target 2027, 2028 and 2030 - Univest"
-2026-12-22,FSL,S4,ERN,3,295.95,289.0,302.9,309.85,0.96,55.0,0.51,Firstsource Solutions shares tumble over 17% as Q1 profit falls 2% YoY to ₹166 crore; check June quarter results - Upstox
-2026-12-22,PETRONET,S2+S4,ERN,3,340.05,326.0,354.1,368.15,0.95,56.9,0.63,"Petronet LNG pays ₹76,700 penalty each to NSE, BSE for Q2FY27 non-compliance - scanx.trade"
-2026-12-22,CUPID,S2+S4,EXP,3,442.85,408.6,477.1,511.35,0.94,61.0,0.55,Cupid Will Be a Part of the F&O Segment from December 30 After Rallying Over 500% in a Year: What the Move Means for Investors and Traders - Kotak Neo
-2026-12-22,CCAVENUE,S3,NEWS,3,121.0,114.54,127.46,133.92,0.93,49.6,2.47,CCAVENUE Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,LAURUSLABS,S2,ERN,3,2719.7,2583.0,2856.4,2993.1,0.92,60.5,0.92,Laurus Labs Share Price Falls After Promoters Sell Shares Worth ₹500 Crore Despite Strong Q2 Results - Kotak Neo
-2026-12-22,CNL,S3+S4,EXP,3,1329.7,1230.2,1429.2,1528.7,0.91,53.5,2.07,Creative Newtech (NSE:CNL) Announces EGM on November 28 to Approve Zicom SaaS Stake Acquisition - Kalkine Media
-2026-12-22,INDGN,S2,NEWS,3,701.55,676.65,726.45,751.35,0.91,61.5,0.74,INDGN Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,PARKHOTELS,S3,NEWS,3,102.35,97.5,107.2,112.05,0.91,53.4,7.2,PARKHOTELS Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,SAMBHV,S2,EXP,3,183.91,178.1,189.72,195.53,0.87,59.6,0.32,"Sambhv Steel Tubes shares jump 8%, extend two-day surge to 24% on heavy volumes; expansion plans in focus - Moneycontrol.com"
-2026-12-22,SONACOMS,S2,ERN,3,984.2,950.6,1017.8,1051.4,0.87,61.3,0.66,"Sona BLW Precision Forgings Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit"
-2026-12-22,BELRISE,S4,EXP,3,242.23,231.5,252.96,263.69,0.84,58.2,0.58,56% rise in a year! Small-cap stock jumps 8% on Spanish Aerospace acquisition deal | What should investors do? - Livemint
-2026-12-22,SUDEEPPHRM,S2,NEWS,3,1555.2,1442.59,1667.81,1780.41,0.84,65.6,0.49,SUDEEPPHRM Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,BLUESTARCO,S4,NEWS,3,1780.2,1696.0,1864.4,1948.6,0.83,60.2,0.65,BLUESTARCO Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,POWERINDIA,S4,NEWS,3,32000.0,30070.0,33930.0,35860.0,0.83,56.6,0.8,POWERINDIA Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,SJS,S4,,3,2163.8,2032.2,2295.4,2427.0,0.81,55.1,0.58,
-2026-12-22,PWL,S4,NEWS,3,144.65,137.02,152.28,159.91,0.8,59.1,0.66,PWL Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,GRASIM,S4,ERN,3,3136.8,3006.2,3267.4,3398.0,0.78,52.7,0.79,"Grasim Industries Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit"
-2026-12-22,HDFCAMC,S2+S4,ERN,3,2700.0,2586.6,2813.4,2926.8,0.75,57.4,0.63,HDFC AMC Q2 Results: HDFC AMC Share Price Closed Up 5.14% As Revenue And EBITDA Beat Estimates - Kotak Neo
-2026-12-22,GREENPLY,S3,NEWS,3,260.3,242.0,278.6,296.9,0.73,48.3,2.72,GREENPLY Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,LGEINDIA,S2+S4,NEWS,3,1785.7,1720.2,1851.2,1916.7,0.73,56.8,0.42,LGEINDIA Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,PIDILITIND,S2+S4,NEWS,3,1602.3,1533.0,1671.6,1740.9,0.73,53.7,0.72,PIDILITIND Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,JYOTICNC,S2+S4,NEWS,3,1179.2,1117.8,1240.6,1302.0,0.71,61.4,0.66,JYOTICNC Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,MEESHO,S2,ERN,3,269.65,256.2,283.1,296.55,0.65,62.0,0.89,Meesho shares trade flat even as Q2 loss narrows to Rs 132 crore; brokerages remain mixed - Moneycontrol.com
-2026-12-22,DLINKINDIA,S3,ERN,3,406.45,390.15,422.75,439.05,0.62,51.5,3.15,Solid Earnings May Not Tell The Whole Story For D-Link (India) (NSE:DLINKINDIA) - Simply Wall St
-2026-12-22,BEL,S4,ERN,3,419.2,402.2,436.2,453.2,0.61,57.4,0.66,"Bharat Electronics Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit"
-2026-12-22,HAL,S2,ERN,3,5561.5,5339.48,5783.52,6005.55,0.61,69.4,0.68,"Defence Stock: HAL's Tejas Mk1A Breakthrough May Trigger Re-Rating, Four Brokerages See Up To 22% Upside - NDTV Profit"
-2026-12-22,AEGISVOPAK,S2,NEWS,3,312.35,300.53,324.17,336.0,0.52,66.5,0.65,AEGISVOPAK Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,LUMAXTECH,S2,NEWS,3,2440.9,2251.0,2630.8,2820.7,0.51,59.4,0.61,LUMAXTECH Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,MMFL,S2,NEWS,3,721.25,662.05,780.45,839.65,0.48,63.1,0.5,MMFL Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,LTTS,S2,NEWS,3,4525.2,4339.0,4711.4,4897.6,0.46,62.1,0.85,"LTTS, Dr. Reddy’s, Apollo Micro Systems among buzzing stocks as SENSEX, NIFTY50 trade flat in noon deals - Upstox"
-2026-12-22,NITINSPIN,S2,ERN,3,747.35,710.45,784.25,821.15,0.46,64.0,0.64,Nitin Spinners' (NSE:NITINSPIN) Solid Profits Have Weak Fundamentals - Simply Wall St
-2026-12-22,BORANA,S3,EXP,3,259.65,238.8,280.5,301.35,0.44,59.4,4.14,Craft Emerging Market Fund picks up 1.4% stake in Borana Weaves from Pine Oak Global Fund - Moneycontrol.com
-2026-12-22,RATNAVEER,S2,ERN,3,513.2,463.87,562.53,611.86,0.43,82.7,0.79,Ratnaveer Precision surges 8% on healthy Q2; zooms 200% from March low - Business Standard
-2026-12-22,COHANCE,S2,NEWS,3,565.05,517.65,612.45,659.85,0.42,66.2,0.25,COHANCE Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,TECHM,S2+S4,ERN,3,960.8,917.0,1004.6,1048.4,0.41,59.6,0.97,"Tech Mahindra Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit"
-2026-12-22,ARIS,S2,EXP,3,212.3,190.8,233.8,255.3,0.4,69.0,0.45,Arisinfra Solutions promoter buys 4.75 lakh shares; stake rises to 21.59% - scanx.trade
-2026-12-22,ROLEXRINGS,S2+S4,NEWS,3,204.11,183.24,224.98,245.85,0.4,59.4,0.69,ROLEXRINGS Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,CORONA,S2,EXP,3,2677.8,2380.0,2975.6,3273.4,0.39,63.4,0.18,ChrysCapital sells 3.8% stake in Corona Remedies; Kae Capital offloads Rs 250 crore worth of Zetwerk... - Moneycontrol.com
-2026-12-22,CRAFTSMAN,S2,ERN,3,13348.0,12121.0,14575.0,15802.0,0.39,67.7,0.44,"Craftsman Automation Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit"
-2026-12-22,ICIL,S2,ERN,3,707.9,654.2,761.6,815.29,0.39,72.9,0.27,Indo Count Industries Limited Earnings Missed Analyst Estimates: Here's What Analysts Are Forecasting Now - Simply Wall St
-2026-12-22,TATACONSUM,S4,ERN,3,1166.2,1114.2,1218.2,1270.2,0.38,61.8,0.86,Q1 earnings review: What Nestle India and Tata Consumer results say about FMCG demand - Upstox
-2026-12-22,UDS,S4,NEWS,3,227.54,215.01,240.07,252.6,0.36,58.4,1.33,UDS Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,FLUOROCHEM,S2,NEWS,3,5607.5,5200.0,6015.0,6422.5,0.35,69.8,0.98,FLUOROCHEM Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,FORCEMOT,S2,,3,25305.0,22400.0,28210.0,31115.0,0.34,78.3,0.83,Here's Why We Think Force Motors (NSE:FORCEMOT) Is Well Worth Watching - Simply Wall St
-2026-12-22,GOKEX,S2,NEWS,3,933.75,776.65,1090.85,1247.95,0.33,75.7,0.37,GOKEX Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,GREAVESCOT,S2,ERN,3,379.35,318.55,440.15,500.95,0.33,76.9,0.62,Greaves Cotton's (NSE:GREAVESCOT) Solid Earnings Are Supported By Other Strong Factors - Simply Wall St
-2026-12-22,ENDURANCE,S2,NEWS,3,2925.3,2487.0,3363.6,3801.9,0.32,67.6,0.28,"Endurance Technologies share price zooms 12%, nears record high; what's driving the gains and should you buy? - Livemint"
-2026-12-22,QPOWER,S2,NEWS,3,1743.9,1607.4,1880.4,2016.9,0.32,61.9,0.72,QPOWER Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,EICHERMOT,S2,NEWS,3,8411.0,8040.0,8782.0,9153.0,0.31,66.3,0.82,"Weekly Recap: Shares reach 52-week high and Emkay raises target to ₹9,400 - TradingView"
-2026-12-22,ANGELONE,S2,EXP,3,402.7,375.25,430.15,457.6,0.3,68.2,0.51,Angel One Shares Fall 2% Despite November Orders Hitting 25-Month High; Daily Average Rises 11% - Kotak Neo
-2026-12-22,GALAPREC,S2,ERN,3,1354.6,1082.0,1627.2,1899.8,0.3,65.7,0.48,Gala Precision Engineering Q2 FY27 Results Board Approval - Kalkine India
-2026-12-22,NEULANDLAB,S2,NEWS,3,23045.0,21305.0,24785.0,26525.0,0.28,66.1,0.52,NEULANDLAB Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,KPRMILL,S2,ERN,3,1258.9,1191.0,1326.8,1394.7,0.27,66.3,0.61,"K P R Mill Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit"
-2026-12-22,PERSISTENT,S2+S4,ERN,3,6429.0,6145.0,6713.0,6997.0,0.27,59.0,0.97,"Persistent Systems Share Price Falls After Q2 FY27 Results as Profit Drops 25.4%, Revenue Rises 30.3% - Kotak Neo"
-2026-12-22,METROPOLIS,S2,NEWS,3,631.3,603.05,659.55,687.8,0.24,66.3,0.43,METROPOLIS Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,STYLEBAAZA,S2,EXP,3,696.7,556.75,836.65,976.6,0.24,78.2,0.72,Aditya Kumar Halwasiya acquires 6 per cent stake in Baazar Style Retail through Block Deal - ET Retail
-2026-12-22,APOLLOHOSP,S2,NEWS,3,9628.0,9224.5,10031.5,10435.0,0.23,71.9,0.79,APOLLOHOSP Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,GMMPFAUDLR,S2,NEWS,3,1598.6,1391.2,1806.0,2013.4,0.22,65.0,0.75,GMMPFAUDLR Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,EUROBOND,S3,NEWS,3,134.01,117.0,151.02,168.03,0.21,56.5,10.59,Euro Panel Products EUROBOND CRISIL BBB+ Rating Reaffirmed - Kalkine India
-2026-12-22,FAZE3Q,S2,ERN,3,686.4,543.05,829.75,973.1,0.21,69.3,0.47,Faze Three's (NSE:FAZE3Q) Earnings Are Weaker Than They Seem - Simply Wall St
-2026-12-22,NELCAST,S2,NEWS,3,209.14,162.0,256.28,303.42,0.21,76.0,0.26,Nelcast (NSE:NELCAST) Could Be A Buy For Its Upcoming Dividend - Simply Wall St
-2026-12-22,NRBBEARING,S2,NEWS,3,531.55,468.7,594.4,657.25,0.21,66.9,0.54,NRBBEARING Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,MANAKCOAT,S2,EXP,3,204.87,158.0,251.74,298.61,0.2,73.9,0.48,Manaksia Coated Metals (NSE:MANAKCOAT) Signs MoU for ₹545 Crore Kutch Expansion - Kalkine India
-2026-12-22,NH,S2,NEWS,3,2115.9,2015.4,2216.4,2316.9,0.19,68.9,0.75,NH Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,SANATHAN,S2,,3,622.65,557.2,688.1,753.55,0.19,63.9,0.85,SANATHAN TEXTILES LIMITED Share Price - Live NSE: SANATHAN Stock Price & Chart - Upstox
-2026-12-22,JPOLYINVST,S1+S3,EXP,3,1045.6,888.0,1203.2,1360.8,0.18,73.6,5.57,Jindal Poly Investment and Finance Co.Ltd (NSE:JPOLYINVST) Stock PDF (Updated: 2026/12/20) - GuruFocus
-2026-12-22,TORNTPHARM,S2,NEWS,3,5264.0,4905.0,5623.0,5982.0,0.15,69.7,0.71,TORNTPHARM Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,DYNAMATECH,S2,NEWS,3,14825.0,13810.0,15840.0,16855.0,0.14,64.8,0.78,DYNAMATECH Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,ANURAS,S2,NEWS,3,1431.9,1378.26,1485.54,1539.19,0.12,80.4,0.99,ANURAS Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,BHEL,S2,ERN,3,454.75,421.3,488.2,521.65,0.11,62.9,0.75,"BHEL shares fall over 4% despite stellar Q2; CLSA flags rich valuations, JM Financial raises target - Moneycontrol.com"
-2026-12-22,ICEMAKE,S3,ERN,3,714.85,663.0,766.7,818.55,0.11,66.3,4.74,Ice Make Refrigeration (NSE:ICEMAKE) Q2 FY27 Unaudited Financial Results: Revenue and Profit Surge - Kalkine Media
-2026-12-22,MOTILALOFS,S2,,3,1316.7,1200.7,1432.7,1548.7,0.11,67.3,0.74,Motilal Oswal Financial Services (NSEI:MOTILALOFS) Stock Forecast & Analyst Predictions - Simply Wall St
-2026-12-22,ZYDUSLIFE,S2,EXP,3,1339.3,1171.1,1507.5,1675.7,0.11,74.3,0.97,Zydus Lifesciences ZYDUSLIFE Acquires Oncology JV Stake - Kalkine India
-2026-12-22,PPLPHARMA,S2,NEWS,3,273.77,247.1,300.44,327.11,0.1,70.9,0.67,PPLPHARMA Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,PRIVISCL,S2,NEWS,3,3983.3,3720.0,4246.6,4509.9,0.1,73.4,0.79,PRIVISCL Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,CYIENT,S2,ERN,3,1471.3,1333.8,1608.8,1746.3,0.09,69.6,0.3,Cyient shares rally 11% to 52-week high as Q2 profit soars 17% QoQ; dividend of ₹12/share declared - Upstox
-2026-12-22,ARFIN,S2,ERN,3,123.78,111.94,135.62,147.46,0.07,78.4,0.88,We Think Arfin India's (NSE:ARFIN) Profit Is Only A Baseline For What They Can Achieve - Simply Wall St
-2026-12-22,DATAPATTNS,S2,NEWS,3,5095.0,4284.0,5906.0,6717.0,0.06,72.0,0.68,DATAPATTNS Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,CHALET,S2,ERN,3,920.05,864.55,975.55,1031.05,0.04,68.9,0.57,Chalet Hotels core EBITDA rises 15% in Q1FY27 despite PAT drop - scanx.trade
-2026-12-22,POONAWALLA,S2,ERN,3,542.2,488.35,596.05,649.9,0.04,68.2,0.76,Poonawalla Fincorp Q2 FY27 Results: PAT Rises 406.8% YoY To ₹375 Crore As Net Interest Income Grows - Kotak Neo
-2026-12-22,RKFORGE,S2,NEWS,3,924.7,782.0,1067.4,1210.1,0.04,77.0,0.76,RKFORGE Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,AARTIPHARM,S2,,3,1240.0,1089.9,1390.1,1540.2,0.03,70.3,0.8,Unpleasant Surprises Could Be In Store For Aarti Pharmalabs Limited's (NSE:AARTIPHARM) Shares - Simply Wall St
-2026-12-22,MINDACORP,S2,NEWS,3,829.4,696.0,962.8,1096.2,0.03,75.8,0.92,MINDACORP Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,COFORGE,S2,EXP,3,2330.0,2133.0,2527.0,2724.0,0.0,69.6,0.32,Coforge Share Price Falls Over 5% Amid Block Deal Concerns on NSE and BSE; Advent May Offload Up to 10% Stake - Kotak Neo
-2026-12-22,MAXHEALTH,S2,,3,1142.9,1051.9,1233.9,1324.9,0.0,71.2,0.72,MAXHEALTH Share Price Today - Max Healthcare Institute on NSE/BSE - scanx.trade
-2026-12-22,NAVINFLUOR,S2,NEWS,3,12090.0,10709.0,13471.0,14852.0,0.0,78.8,0.7,NAVINFLUOR Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,NIRAJISPAT,S1+S3,,3,348.0,236.4,459.6,571.2,0.0,79.1,3.59,Niraj Ispat Industries Ltd. Share Price Today | Niraj Ispat Live NSE/BSE - Value Research
-2026-12-22,SWARAJ,S2+S4,ERN,2,424.45,411.5,437.4,450.35,1.97,60.2,0.27,"Swaraj Engines shares zoom 15% as Q2 net profit rises 22%, revenue up 26% - Business Standard"
-2026-12-22,DBOL,S2+S4,ERN,2,155.84,150.05,161.63,167.42,1.84,56.4,0.42,Dhampur Bio Organics DBOL Trading Window Closed Q2 FY27 - Kalkine India
-2026-12-22,AIROLAM,S4,ERN,2,100.43,96.0,104.86,109.29,1.82,52.2,0.83,"Airo Lam (NSE:AIROLAM) Q2 FY27: Revenue Up 30%, Net Profit Up 42% - Kalkine India"
-2026-12-22,THOMASCOTT,S4,ERN,2,350.35,312.2,388.5,426.65,1.8,56.9,0.23,"Over 1,000% Return In Five Years: This Apparel Maker Hits Fresh 52-Week High; Here's Why - NDTV Profit"
-2026-12-22,TINNARUBR,S4,ERN,2,946.25,911.7,980.8,1015.35,1.79,57.1,0.25,"Tinna Rubber and Infrastructure Limited Share Price, Results and Technical Analysis | 19 November 2026 - Kalkine India"
-2026-12-22,ZIMLAB,S4,EXP,2,150.64,142.64,158.64,166.64,1.72,52.4,0.24,Zim Laboratories ZIMLAB Investor Meet December 2026 - Kalkine India
-2026-12-22,HISARMETAL,S3,ERN,2,142.64,135.7,149.58,156.52,1.69,50.2,8.92,Hisar Metal Industries Q2 FY27 Results Published in Newspapers - Kalkine India
-2026-12-22,CHEMBOND,S4,EXP,2,212.16,201.91,222.41,232.66,1.64,54.8,0.53,"Chembond Chemicals promoter group acquires 2,521 shares in open market - scanx.trade"
-2026-12-22,SYMPHONY,S3,NEWS,2,524.3,502.0,546.6,568.9,1.56,49.4,2.01,SYMPHONY Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,SECMARK,S4,,2,152.0,145.4,158.6,165.2,1.43,51.0,0.94,SecMark Consultancy SECMARK: Mineral Exchange Subsidiary Status Change - Kalkine India
-2026-12-22,GOACARBON,S3,ERN,2,362.95,348.0,377.9,392.85,1.39,44.7,2.86,Goa Carbon (NSE:GOACARBON) Announces Trading Window Closure Starting 22 December 2026 Ahead of Q3 Results - Kalkine Media
-2026-12-22,ORIENTHOT,S2+S4,,2,179.17,173.16,185.18,191.19,1.2,54.5,0.55,Does Oriental Hotels (NSE:ORIENTHOT) Deserve A Spot On Your Watchlist? - Simply Wall St
-2026-12-22,VSSL,S2,,2,403.85,364.65,443.05,482.25,0.85,60.0,0.18,
-2026-12-22,DCMNVL,S4,NEWS,2,170.94,161.1,180.78,190.62,0.8,50.5,0.86,DCM Nouvelle Share Price Target 2026 Analyst Forecast - Univest
-2026-12-22,SHANTIGEAR,S4,,2,534.7,450.0,619.4,704.1,0.79,56.4,0.59,"Shanthi Gears Limited (NSE:SHANTIGEAR) Is About To Go Ex-Dividend, And It Pays A 1.1% Yield - Simply Wall St"
-2026-12-22,SATIN,S4,NEWS,2,249.02,227.99,270.05,291.08,0.66,52.2,0.51,SATIN Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,NGLFINE,S4,EXP,2,2949.3,2707.4,3191.2,3433.1,0.62,55.2,0.34,NGL Fine-Chem Limited (NSE:NGLFINE) Stock Rockets 32% As Investors Are Less Pessimistic Than Expected - Simply Wall St
-2026-12-22,TIIL,S4,NEWS,2,2843.9,2688.2,2999.6,3155.3,0.57,53.9,0.39,TIIL Forecast — Price Target — Prediction for 2027 - TradingView
-2026-12-22,TFCILTD,S2,,2,167.88,151.76,184.0,200.12,0.56,48.5,0.41,
-2026-12-22,WIPL,S4,,2,163.99,152.5,175.48,186.97,0.51,52.7,0.16,Western India Plywoods (NSEI:WIPL) - Stock Analysis - Simply Wall St
-2026-12-22,PATELRMART,S2+S4,ERN,2,250.48,233.25,267.71,284.94,0.49,61.4,0.57,"Patel Retail Accelerates Growth in Q1 FY27; Total Income Rises 69% YoY to ₹310 Cr, PAT Grows 37% - ANI News"
-2026-12-22,DIFFNKG,S2,ERN,2,479.1,432.5,525.7,572.3,0.47,63.3,0.63,Investors Shouldn't Be Too Comfortable With Diffusion Engineers' (NSE:DIFFNKG) Earnings - Simply Wall St
-2026-12-22,NINSYS,S2,ERN,2,1414.1,1171.4,1656.8,1899.5,0.42,79.8,0.9,NINtec Systems (NSE:NINSYS) Strong Profits May Be Masking Some Underlying Issues - Simply Wall St
-2026-12-22,ORISSAMINE,S3,,2,3280.8,3033.0,3528.6,3776.4,0.34,54.0,3.35,The Orissa Minerals Development Company Ltd. Share Price Live Today - CNBC TV18
-2026-12-22,AERONEU,S2,NEWS,2,101.55,93.9,109.2,116.85,0.27,76.3,0.52,Aeroflex Neu Share Price Target 2026: Rs 105 Analyst Forecast - Univest
-2026-12-22,ISFT,S2,ERN,2,132.0,119.01,144.99,157.98,0.23,69.5,0.56,IntraSoft Technologies (NSE:ISFT): What Did Q2 FY27 Consolidated Results Reveal? - Kalkine India
-2026-12-22,VINYLINDIA,S2,ERN,2,325.51,241.15,409.87,494.23,0.22,74.0,0.72,Vinyl Chemicals (India)'s (NSE:VINYLINDIA) Anemic Earnings Might Be Worse Than You Think - Simply Wall St
-2026-12-22,GLOBAL,S2,,2,174.21,133.1,215.32,256.43,0.04,73.9,0.41,AKIKO GLOBAL SERVICES L Share Price - Upstox
+2026-12-23,SOLARINDS,S4,NEWS,5,19910.0,19585.0,20235.0,20560.0,2.63,53.1,2.12,SOLARINDS Forecast — Price Target — Prediction for 2027 - TradingView
+2026-12-23,ZENTEC,S4,NEWS,5,1916.7,1830.4,2003.0,2089.3,2.4,57.3,1.24,ZENTEC Forecast — Price Target — Prediction for 2027 - TradingView
+2026-12-23,ORCHPHARMA,S4,NEWS,5,1081.3,1037.85,1124.75,1168.2,2.33,54.8,1.4,ORCHPHARMA Forecast — Price Target — Prediction for 2027 - TradingView
+2026-12-23,HIRECT,S3,ERN,4,678.8,662.0,695.6,712.4,14.9,20.5,2.46,Why Did Hind Rectifiers (NSE: HIRECT) Shares Crash Over 14% After Q4 Results? - Kalkine India
+2026-12-23,BHARATFORG,S4,NEWS,4,1880.0,1868.5,1891.5,1902.99,14.7,53.1,0.51,BHARATFORG Forecast — Price Target — Prediction for 2027 - TradingView
+2026-12-23,MACPOWER,S4,ERN,4,2464.9,2435.5,2494.3,2523.7,10.26,55.0,0.71,Macpower CNC Machines (NSE:MACPOWER) Strong Profits May Be Masking Some Underlying Issues - Simply Wall St
+2026-12-23,CPPLUS,S2+S4,ERN,4,4319.9,4225.6,4414.2,4508.5,3.84,52.3,0.79,"Aditya Infotech Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit"
+2026-12-23,RBLBANK,S2+S4,ERN,4,408.45,403.85,413.05,417.65,3.79,54.4,0.45,RBL Bank shares tumble over 8% despite 170% YoY growth in Q2 profits; here’s what's weighing down the stock - Upstox
+2026-12-23,WOCKPHARMA,S4,ERN,4,2292.9,2206.9,2378.9,2464.9,3.52,52.4,0.43,Wockhardt's (NSE:WOCKPHARMA) Strong Earnings Are Of Good Quality - Simply Wall St
+2026-12-23,ANTHEM,S2+S4,EXP,4,1025.5,1001.4,1049.6,1073.7,3.46,55.5,0.31,"Anthem Biosciences shares fall up to 9% as 3.4% stake changes hands in Rs 1,934-crore block deals - Moneycontrol.com"
+2026-12-23,BANKBARODA,S4,ERN,4,288.95,284.75,293.15,297.35,3.37,54.6,0.64,"Bank of Baroda Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit"
+2026-12-23,JLHL,S4,,4,310.6,295.7,325.5,340.4,3.15,53.3,0.17,Jupiter Life Line Hospitals (NSEI:JLHL) Stock Forecast & Analyst Predictions - Simply Wall St
+2026-12-23,AARTIDRUGS,S2+S4,ERN,4,527.85,513.3,542.4,556.95,2.88,58.9,0.41,"Aarti Drugs Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit"
+2026-12-23,IGIL,S4,ERN,4,460.85,443.1,478.6,496.35,2.62,53.6,0.57,Q2 result impact: IGIL shares hit 10% upper circuit; PAT up 43% to ₹185 cr - Business Standard
+2026-12-23,LAURUSLABS,S2+S4,ERN,4,2690.6,2631.27,2749.93,2809.26,2.62,58.2,0.59,"164% Return In One Year: Laurus Labs Shares Rally 5% As Jefferies Upgrades To 'Buy', Check Target Price - NDTV Profit"
+2026-12-23,SWSOLAR,S3,ERN,4,155.8,146.9,164.7,173.6,2.58,46.9,7.46,Analysts Are Updating Their Sterling and Wilson Renewable Energy Limited (NSE:SWSOLAR) Estimates After Its First-Quarter Results - Webull
+2026-12-23,INDIASHLTR,S3,NEWS,4,590.45,564.5,616.4,642.35,2.47,42.3,2.41,INDIASHLTR Forecast — Price Target — Prediction for 2027 - TradingView
+2026-12-23,SHARDAMOTR,S2+S4,ERN,4,1119.3,1092.1,1146.5,1173.7,2.39,59.6,0.38,We Think That There Are Some Issues For Sharda Motor Industries (NSE:SHARDAMOTR) Beyond Its Promising Earnings - Simply Wall St
+2026-12-23,TEJASNET,S3,ERN,4,409.5,384.5,434.5,459.5,2.38,48.8,3.61,"Tejas Networks Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit"
+2026-12-23,DLF,S2+S4,ERN,4,791.1,780.1,802.1,813.1,2.26,54.3,0.37,"DLF Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit"
+2026-12-23,TBZ,S3,NEWS,4,541.6,520.3,562.9,584.2,2.21,43.7,3.89,TBZ Shares Surge Over 38% in Two Sessions After GRT Jewellers Takeover Deal: What’s Driving the Rally? - Kotak Neo
+2026-12-23,TSFINV,S4,EXP,4,448.15,440.35,455.95,463.75,2.21,59.5,1.09,Should You Be Adding TSF Investments (NSE:TSFINV) To Your Watchlist Today? - Simply Wall St
+2026-12-23,SIGMAADV,S4,ERN,4,995.4,953.5,1037.3,1079.2,2.18,52.2,0.42,We Don’t Think Sigma Advanced Systems' (NSE:SIGMAADV) Earnings Should Make Shareholders Too Comfortable - Simply Wall St
+2026-12-23,NACLIND,S3,,4,119.7,113.1,126.3,132.9,2.13,50.5,4.36,NACL Industries (NSE:NACLIND): Why Did NSE Seek Clarification on Volume Surge? - Kalkine India
+2026-12-23,ASAHIINDIA,S2+S4,NEWS,4,1183.5,1150.3,1216.7,1249.9,2.0,54.9,0.92,ASAHIINDIA Forecast — Price Target — Prediction for 2027 - TradingView
+2026-12-23,TITAN,S4,ERN,4,4742.0,4628.0,4856.0,4970.0,1.65,52.0,1.13,Titan Share Price Falls 4% As Q2 FY27 Jewellery Growth Misses Expectations - Kotak Neo
+2026-12-23,KDDL,S4,NEWS,4,4558.9,4340.1,4777.7,4996.5,1.54,55.8,1.24,KDDL Forecast — Price Target — Prediction for 2027 - TradingView
+2026-12-23,ACE,S4,EXP,4,1318.2,1257.6,1378.8,1439.4,1.47,56.2,2.29,Action Construction Equipment shares gain 3% after Defence Ministry order win - Moneycontrol.com
+2026-12-23,SKYGOLD,S4,ERN,4,904.5,854.35,954.65,1004.8,1.4,50.9,1.05,"Sky Gold and Diamonds shares rally 10% after Q1 profit soars 141% YoY, revenue rises 78% - The Economic Times"
+2026-12-23,SRM,S3,EXP,4,413.65,388.05,439.25,464.85,1.3,53.1,4.1,SRM Contractors discloses promoter subscription intent for preferential issue - scanx.trade
+2026-12-23,KMEW,S4,NEWS,4,713.3,680.45,746.15,779.0,1.24,55.5,1.97,KMEW Forecast — Price Target — Prediction for 2027 - TradingView
+2026-12-23,GRAPHITE,S4,EXP,4,822.5,770.7,874.3,926.1,0.97,54.3,1.18,HEG Ltd shares list at 25% premium after graphite business demerger - Business Standard
+2026-12-23,SSWL,S4,ERN,4,472.2,415.5,528.9,585.6,0.91,51.1,1.48,"Steel Strips zooms 19%, hits record high on heavy volume post Q2 results - Business Standard"
+2026-12-23,MIDHANI,S3,NEWS,4,402.05,378.75,425.35,448.65,0.89,58.4,4.6,MIDHANI Forecast — Price Target — Prediction for 2027 - TradingView
+2026-12-23,AFFLE,S3,NEWS,4,1581.3,1415.0,1747.6,1913.9,0.81,53.7,9.16,AFFLE Forecast — Price Target — Prediction for 2027 - TradingView
+2026-12-23,CANTABIL,S4,EXP,4,277.14,265.0,289.28,301.42,0.75,58.3,2.11,ICICI Prudential MF acquires additional 1% stake in AWL Agri Business for Rs 234 crore - Moneycontrol.com
+2026-12-23,NAZARA,S3,NEWS,4,393.2,361.0,425.4,457.6,0.74,53.4,13.54,"Nazara Tech shares in focus after promoter Nitish Mittersain, others sell shares in Rs 350 crore block dea - The Economic Times"
+2026-12-23,CANFINHOME,S3,NEWS,4,780.15,738.9,821.4,862.65,0.7,54.5,2.28,CANFINHOME Forecast — Price Target — Prediction for 2027 - TradingView
+2026-12-23,360ONE,S4,NEWS,4,1267.9,1221.1,1314.7,1361.5,0.62,60.7,1.11,360 One Wam share price jumps 4% today on appointment of new CEO | Should you buy or sell? - Livemint
+2026-12-23,HONASA,S4,EXP,4,559.85,522.6,597.1,634.35,0.58,61.1,1.44,Peak XV Partners Investments VI Sold 25.9 Million Shares In Honasa Consumer Via Block Deal On NSE At 512.06 Rupeesper Share - Exchange Data - TradingView
+2026-12-23,RPSGVENT,S3,ERN,4,877.5,839.95,915.05,952.6,0.57,57.5,2.15,The Strong Earnings Posted By RPSG Ventures (NSE:RPSGVENT) Are A Good Indication Of The Strength Of The Business - Simply Wall St
+2026-12-23,HAL,S1+S3,ERN,4,5762.5,5353.5,6171.5,6580.5,0.5,75.9,3.3,"Defence Stock: HAL's Tejas Mk1A Breakthrough May Trigger Re-Rating, Four Brokerages See Up To 22% Upside - NDTV Profit"
+2026-12-23,DIAMONDYD,S3,ERN,4,1046.7,993.0,1100.4,1154.1,0.48,56.9,8.35,Prataap Snacks Limited (NSE:DIAMONDYD) Just Released Its Third-Quarter Results And Analysts Are Updating Their Estimates - Simply Wall St
+2026-12-23,NAVNETEDUL,S3,NEWS,4,125.01,114.6,135.42,145.83,0.48,58.3,3.63,Should You Buy Navneet Education Limited (NSE:NAVNETEDUL) For Its Upcoming Dividend? - Simply Wall St
+2026-12-23,HDFCAMC,S4,ERN,4,2729.4,2611.4,2847.4,2965.4,0.47,60.3,1.31,HDFC AMC Q2 Results: HDFC AMC Share Price Closed Up 5.14% As Revenue And EBITDA Beat Estimates - Kotak Neo
+2026-12-23,MODIS,S3,,4,459.8,414.4,505.2,550.6,0.44,64.0,2.25,Godfrey Phillips shares rally 9% on Lalit Modi-Bina Modi reconciliation - Business Standard
+2026-12-23,SCPL,S1,,4,806.15,725.0,887.3,968.45,0.43,77.0,1.91,SCPL Share Price Today - Sheetal Cool Products Stock Analysis - Equitypandit
+2026-12-23,AEQUS,S3,ERN,4,237.97,216.62,259.32,280.67,0.38,55.8,2.29,"Aequs Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit"
+2026-12-23,ALEMBICLTD,S4,NEWS,4,109.99,102.51,117.47,124.95,0.35,58.7,1.71,Alembic Ltd Share Price: Buy or Sell - Univest
+2026-12-23,RELIGARE,S3,EXP,4,230.19,215.32,245.06,259.93,0.33,58.8,2.01,"Ashish Dhawan buys 1.11% stake in Religare; Hero MotoCorp picks up Rs 1,758 crore Ather shares - Moneycontrol.com"
+2026-12-23,MARKOLINES,S3,ERN,4,170.25,160.25,180.25,190.25,0.31,58.0,2.8,"Markolines Q2FY27 Results: Order book rises to ₹800 crore, targets 30% growth - scanx.trade"
+2026-12-23,SMSPHARMA,S3+S4,ERN,4,507.55,470.4,544.7,581.85,0.31,59.9,2.4,SMS Pharmaceuticals' (NSE:SMSPHARMA) Earnings Are Of Questionable Quality - Simply Wall St
+2026-12-23,INDUSINDBK,S4,NEWS,4,995.65,929.9,1061.4,1127.15,0.3,59.5,1.17,INDUSINDBK Forecast — Price Target — Prediction for 2027 - TradingView
+2026-12-23,AZAD,S1+S3,ERN,4,2864.8,2575.0,3154.6,3444.4,0.29,70.3,4.28,"Azad India Mobility Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit"
+2026-12-23,TATVA,S3+S4,ERN,4,1762.2,1599.9,1924.5,2086.8,0.29,59.6,2.32,"Tatva Chintan Pharma Chem Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit"
+2026-12-23,NITINSPIN,S1+S3,ERN,4,777.7,710.45,844.95,912.2,0.26,71.7,3.55,Nitin Spinners' (NSE:NITINSPIN) Solid Profits Have Weak Fundamentals - Simply Wall St
+2026-12-23,LUMAXTECH,S3,NEWS,4,2486.5,2251.0,2722.0,2957.5,0.22,62.5,2.68,LUMAXTECH Forecast — Price Target — Prediction for 2027 - TradingView
+2026-12-23,ENGINERSIN,S1+S3,ERN,4,325.65,295.55,355.75,385.85,0.21,63.5,3.02,"Engineers India Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit"
+2026-12-23,ROSSTECH,S3,ERN,4,1747.0,1560.1,1933.9,2120.8,0.21,63.9,2.57,Rossell Techsys' (NSE:ROSSTECH) Solid Earnings May Rest On Weak Foundations - Webull
+2026-12-23,ADVENZYMES,S1,NEWS,4,305.8,282.0,329.6,353.4,0.2,67.5,6.42,ADVENZYMES Forecast — Price Target — Prediction for 2027 - TradingView
+2026-12-23,IVALUE,S3,EXP,4,315.72,249.5,381.94,448.16,0.2,66.1,3.28,Creador exits Ivalue Infosolutions; promoter offloads 1.88% stake in Indo Tech Transformers - Moneycontrol.com
+2026-12-23,ANURAS,S1+S3,NEWS,4,1440.7,1384.2,1497.2,1553.69,0.19,81.7,2.53,ANURAS Forecast — Price Target — Prediction for 2027 - TradingView
+2026-12-23,DATAPATTNS,S1,ERN,4,5190.7,4534.0,5847.4,6504.1,0.16,73.9,1.24,"Data Patterns (India) Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit"
+2026-12-23,POLYMED,S1+S3,NEWS,4,1885.8,1525.1,2246.5,2607.2,0.16,76.5,4.68,POLYMED Forecast — Price Target — Prediction for 2027 - TradingView
+2026-12-23,ALIVUS,S4,NEWS,4,1466.5,1374.2,1558.8,1651.1,0.14,60.8,1.21,SoftBank Group Sells 2.72 crore Lenskart shares; Alivus Life Sciences Promoter Offloads 2.31% Holding - Kotak Neo
+2026-12-23,METROPOLIS,S1+S3,NEWS,4,662.8,603.05,722.55,782.3,0.14,74.9,3.39,METROPOLIS Forecast — Price Target — Prediction for 2027 - TradingView
+2026-12-23,ARVIND,S1,NEWS,4,568.9,500.1,637.7,706.5,0.12,69.0,1.28,ARVIND Forecast — Price Target — Prediction for 2027 - TradingView
+2026-12-23,LINCOLN,S3,NEWS,4,580.1,504.05,656.15,732.2,0.12,74.0,3.51,"Lincoln Pharma Promoter Group buys 1,63,870 Equity shares from open market for nearly Rs. 9 crore - ANI News"
+2026-12-23,RUSTOMJEE,S1+S3,EXP,4,418.9,363.0,474.8,530.7,0.12,69.9,6.72,Rustomjee Promoters to Sell ₹252 Cr Stake via OFS - Kotak Neo
+2026-12-23,SASKEN,S1+S3,ERN,4,2333.6,2015.5,2651.7,2969.8,0.11,75.6,2.44,"Sasken Technologies PAT surges 135% in Q1FY27 on AI, silicon demand - scanx.trade"
+2026-12-23,BELRISE,S1+S3,EXP,4,279.67,231.5,327.84,376.01,0.08,79.7,15.03,Belrise Industries Shares Rise After ₹900 Crore AE Group Acquisition Opens Doors to High-Margin Aerospace Manufacturing - Kotak Neo
+2026-12-23,BOROLTD,S3,NEWS,4,337.75,308.65,366.85,395.95,0.07,64.5,4.77,BOROLTD Forecast — Price Target — Prediction for 2027 - TradingView
+2026-12-23,APLLTD,S1+S3,ERN,4,1178.8,1005.3,1352.3,1525.8,0.06,75.1,3.34,"Alembic Pharmaceuticals Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit"
+2026-12-23,CROMPTON,S3,NEWS,4,226.5,190.4,262.6,298.7,0.06,63.9,2.67,CROMPTON Forecast — Price Target — Prediction for 2027 - TradingView
+2026-12-23,PGIL,S1,ERN,4,1760.8,1522.3,1999.3,2237.8,0.06,81.3,1.6,"Pearl Global Industries (NSE:PGIL) Q2 FY27: Revenue Up 37%, PAT Up 75%, Interim Dividend - Kalkine India"
+2026-12-23,PRIVISCL,S1+S3,NEWS,4,4181.2,3820.1,4542.3,4903.4,0.04,80.7,3.76,PRIVISCL Forecast — Price Target — Prediction for 2027 - TradingView
+2026-12-23,ASTRAMICRO,S3,NEWS,4,1827.1,1684.7,1969.5,2111.9,0.02,62.4,2.75,ASTRAMICRO Forecast — Price Target — Prediction for 2027 - TradingView
+2026-12-23,JSWHL,S3,ERN,4,12622.0,10455.0,14789.0,16956.0,0.02,74.3,14.79,JSW Holdings JSWHL Trading Window Closure Q3 FY27 - Kalkine India
+2026-12-23,MANAKSTEEL,S1,NEWS,4,188.84,146.52,231.16,273.48,0.0,81.7,1.48,Here's What To Make Of Manaksia Steels' (NSE:MANAKSTEEL) Decelerating Rates Of Return - Simply Wall St
+2026-12-23,AXISBANK,S2,ERN,3,1392.5,1390.5,1394.5,1396.5,44.25,48.9,0.47,Axis Bank Share Price Drops 5% Despite Jump in Profits by 38%; Analysts Raise Concerns Over Margin and Fee Income Growth - India Infoline
+2026-12-23,ICICIBANK,S2,,3,1624.4,1622.3,1626.5,1628.6,28.91,51.8,0.7,"ICICI Bank Limited (ICICIBANK.NS) stock price, news, quote and history - Yahoo Finance Singapore"
+2026-12-23,SKMEGGPROD,S4,ERN,3,236.11,234.01,238.21,240.31,12.95,53.0,0.12,Impressive Earnings May Not Tell The Whole Story For SKM Egg Products Export (India) (NSE:SKMEGGPROD) - Simply Wall St
+2026-12-23,MOTHERSON,S2,NEWS,3,164.79,163.2,166.38,167.97,6.41,48.6,0.64,Samvardhana Motherson Share Price: IMI and Akebono Deals - Univest
+2026-12-23,CARRARO,S4,ERN,3,598.25,583.76,612.74,627.23,6.32,58.2,0.05,"Carraro India share price drops over 8%, reversing early market gains post Q4 results - Upstox"
+2026-12-23,ABCAPITAL,S2,,3,405.95,402.25,409.65,413.35,5.81,48.0,0.59,Aditya Birla Capital Ltd. Market Cap – NSE:ABCAPITAL - TradingView
+2026-12-23,KOLTEPATIL,S4,ERN,3,472.8,463.0,482.6,492.4,5.42,53.6,0.11,Kolte-Patil Developers KOLTEPATIL Trading Window Closure Q3 FY27 - Kalkine India
+2026-12-23,INDIGOPNTS,S4,NEWS,3,1086.6,1065.66,1107.54,1128.48,4.65,59.9,0.09,INDIGOPNTS Forecast — Price Target — Prediction for 2027 - TradingView
+2026-12-23,LENSKART,S2,NEWS,3,713.0,704.5,721.5,730.0,4.59,48.3,0.45,"Lenskart Share Price Rises Over 1% After ₹1,850 Crore Block Deal; SoftBank Arm Likely Seller - Kotak Neo"
+2026-12-23,BHARTIARTL,S2,ERN,3,2016.9,1980.7,2053.1,2089.3,4.31,46.2,0.82,"Bharti Airtel Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit"
+2026-12-23,SKFINDUS,S4,ERN,3,2714.2,2678.32,2750.08,2785.96,4.17,55.9,0.72,Some Investors May Be Willing To Look Past SKF India (Industrial)'s (NSE:SKFINDUS) Soft Earnings - Simply Wall St
+2026-12-23,NDLVENTURE,S4,ERN,3,118.2,112.6,123.8,129.4,4.01,51.3,0.15,"NDL Ventures Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit"
+2026-12-23,NAHARPOLY,S3,ERN,3,211.6,202.9,220.3,229.0,3.63,33.7,2.02,There May Be Underlying Issues With The Quality Of Nahar Poly Films' (NSE:NAHARPOLY) Earnings - Simply Wall St
+2026-12-23,VIJAYA,S2,EXP,3,1542.6,1507.7,1577.5,1612.4,3.46,47.6,0.67,Down 56% in 2026! Vijay Kedia portfolio stock Zaggle Prepaid jumps 8% on fresh order win | Buy or sell? - Livemint
+2026-12-23,MODIRUBBER,S3,,3,112.87,108.6,117.14,121.41,3.36,51.5,10.59,MODIRUBBER Historical Data - Equitypandit
+2026-12-23,PETRONET,S2,,3,332.5,326.0,339.0,345.5,3.22,51.2,0.72,
+2026-12-23,EMCURE,S2,NEWS,3,2216.2,2150.0,2282.4,2348.6,2.83,50.4,0.35,EMCURE Forecast — Price Target — Prediction for 2027 - TradingView
+2026-12-23,CHEMBOND,S4,EXP,3,209.64,201.91,217.37,225.1,2.5,52.5,0.37,"Chembond Chemicals promoter group acquires 2,521 shares in open market - scanx.trade"
+2026-12-23,CDSL,S2,NEWS,3,1403.6,1357.0,1450.2,1496.8,2.3,49.6,0.42,CDSL Forecast — Price Target — Prediction for 2027 - TradingView
+2026-12-23,PVRINOX,S2,NEWS,3,1671.4,1633.8,1709.0,1746.6,2.22,52.6,0.74,"PVR Inox Buyback Opens On 10 September: Key Dates, Price And Eligibility - Kotak Neo"
+2026-12-23,SANGAMIND,S2+S4,EXP,3,719.55,700.15,738.95,758.35,2.12,58.9,0.3,Sangam (India) Limited (NSE:SANGAMIND) Shares Investor Interaction Details from 5 November 2026 - Kalkine Media
+2026-12-23,DELHIVERY,S4,ERN,3,465.0,456.75,473.25,481.5,1.94,56.1,0.43,Delhivery shares rally 9% as company swings to ₹41 crore profit in Q2FY27 - Business Standard
+2026-12-23,CUPID,S4,EXP,3,431.7,408.6,454.8,477.9,1.87,56.2,0.34,Cupid Will Be a Part of the F&O Segment from December 30 After Rallying Over 500% in a Year: What the Move Means for Investors and Traders - Kotak Neo
+2026-12-23,SPORTKING,S4,,3,248.25,235.05,261.45,274.65,1.84,55.6,0.37,Sportking India Ltd. Market Cap – NSE:SPORTKING - TradingView
+2026-12-23,LMW,S4,ERN,3,18433.0,17839.0,19027.0,19621.0,1.71,55.4,0.61,"Jyoti CNC vs LMW Share: Q2 Profit, P/E, ROE and Returns - Univest"
+2026-12-23,BECTORFOOD,S4,NEWS,3,226.15,212.73,239.57,252.99,1.67,56.0,0.5,BECTORFOOD Forecast — Price Target — Prediction for 2027 - TradingView
+2026-12-23,EIHOTEL,S4,NEWS,3,361.45,342.35,380.55,399.65,1.67,61.6,0.26,EIHOTEL Forecast — Price Target — Prediction for 2027 - TradingView
+2026-12-23,KIMS,S4,NEWS,3,763.5,736.25,790.75,818.0,1.63,52.9,0.9,KIMS Hospitals secures exchange approval for 7.7 lakh promoter warrants - scanx.trade
+2026-12-23,TIMETECHNO,S4,NEWS,3,200.15,188.66,211.64,223.13,1.61,53.6,0.85,TIMETECHNO Forecast — Price Target — Prediction for 2027 - TradingView
+2026-12-23,DIVISLAB,S2,NEWS,3,12600.0,12324.68,12875.32,13150.64,1.59,64.0,0.41,DIVISLAB Forecast — Price Target — Prediction for 2027 - TradingView
+2026-12-23,QPOWER,S2+S4,NEWS,3,1677.9,1607.4,1748.4,1818.9,1.56,54.9,0.72,QPOWER Forecast — Price Target — Prediction for 2027 - TradingView
+2026-12-23,KRISHNADEF,S2,ERN,3,1502.4,1420.0,1584.8,1667.2,1.54,64.0,0.81,Krishna Defence (NSE:KRISHNADEF): Has It Confirmed Full Demat Compliance for Q2 FY27? - Kalkine India
+2026-12-23,BAJFINANCE,S2+S4,ERN,3,1085.0,1043.6,1126.4,1167.8,1.52,52.2,0.59,Weekly Recap: Q2 FY27 profit rises 29% and early gold loan stress - TradingView
+2026-12-23,GVT&D,S4,ERN,3,4245.5,4058.8,4432.2,4618.9,1.46,50.9,0.47,"GE Vernova T&D India Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit"
+2026-12-23,SANSERA,S2,EXP,3,5270.6,5113.53,5427.67,5584.75,1.46,63.6,0.63,"Sansera Engineering promoters offload Rs 1,660 crore stake after stock triples in 2026; SBI, Kotak, HDFC M - The Economic Times"
+2026-12-23,CIPLA,S2,NEWS,3,1525.6,1476.9,1574.3,1623.0,1.42,60.3,0.73,Sun Pharma and Cipla Shares Jump Over 4.5% Each as India-US Trade Deal Eases Pharma Tariff Concerns - Kotak Neo
+2026-12-23,CAPILLARY,S3,ERN,3,487.85,462.1,513.6,539.35,1.39,40.8,6.92,Analysts Have Made A Financial Statement On Capillary Technologies India Limited's (NSE:CAPILLARY) First-Quarter Report - Simply Wall St
+2026-12-23,JYOTICNC,S2+S4,NEWS,3,1163.2,1119.1,1207.3,1251.4,1.35,58.1,0.53,Jyoti CNC Automation Share Price: Buy or Sell - Univest
+2026-12-23,JASH,S4,NEWS,3,544.1,526.0,562.2,580.3,1.34,52.9,0.75,JASH Forecast — Price Target — Prediction for 2027 - TradingView
+2026-12-23,SIEMENS,S4,ERN,3,3799.6,3601.1,3998.1,4196.6,1.33,60.8,0.81,"Siemens Energy India shares rise over 5% after Q4 results beat estimates; Jefferies, Nuvama cut target pri - The Economic Times"
+2026-12-23,YATHARTH,S2+S4,NEWS,3,1114.9,1073.3,1156.5,1198.1,1.3,57.7,0.8,"Yatharth Hospital Share Price Hits Record High After ₹3,150-Crore Advent Deal - Kotak Neo"
+2026-12-23,PDSL,S4,NEWS,3,467.1,433.05,501.15,535.2,1.29,59.2,0.39,PDSL Forecast — Price Target — Prediction for 2027 - TradingView
+2026-12-23,KPRMILL,S2+S4,ERN,3,1238.3,1207.7,1268.9,1299.5,1.26,58.3,0.41,"K P R Mill Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit"
+2026-12-23,ITCHOTELS,S2,NEWS,3,200.59,195.02,206.16,211.73,1.21,63.6,0.42,"ITC Hotels shares jump 9% as shares change hands in ₹2,367-cr block deal - Business Standard"
+2026-12-23,GODREJAGRO,S3,NEWS,3,570.1,540.1,600.1,630.1,1.2,43.6,2.19,GODREJAGRO Forecast — Price Target — Prediction for 2027 - TradingView
+2026-12-23,PIDILITIND,S2+S4,NEWS,3,1598.6,1552.0,1645.2,1691.8,1.17,52.9,0.73,PIDILITIND Forecast — Price Target — Prediction for 2027 - TradingView
+2026-12-23,SONACOMS,S2+S4,ERN,3,985.0,960.2,1009.8,1034.6,1.15,61.5,0.74,"Sona BLW Precision Forgings Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit"
+2026-12-23,BALUFORGE,S4,NEWS,3,516.0,494.75,537.25,558.5,1.13,50.9,0.9,"Balu Forge Industries Secures NSE, BSE FCCB Approval | Market News & Analysis - Multibagg AI"
+2026-12-23,ABB,S2,ERN,3,7535.0,7288.0,7782.0,8029.0,1.11,63.3,0.79,"Stock Picks Today: NSE, ABB India, Lupin, Syrma And More On Brokerages' Radar - NDTV Profit"
+2026-12-23,RUBICON,S2,ERN,3,2079.4,1930.5,2228.3,2377.2,1.04,64.1,0.84,"Rubicon Research jumps 15% to hit 52-week high on Q4 results, dividend news - Business Standard"
+2026-12-23,CRAFTSMAN,S2,ERN,3,13025.0,12246.0,13804.0,14583.0,1.03,60.9,0.84,"Craftsman Automation Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit"
+2026-12-23,FINEORG,S2,NEWS,3,6450.0,6170.15,6729.85,7009.69,0.99,67.3,0.43,FINEORG Forecast — Price Target — Prediction for 2027 - TradingView
+2026-12-23,MANKIND,S2,ERN,3,2796.6,2728.1,2865.1,2933.6,0.99,62.7,0.54,"Mankind Pharma stock surges 9% after strong Q2 results; Kotak sees big upside, other brokerages cautious - Moneycontrol.com"
+2026-12-23,GRANULES,S2+S4,ERN,3,862.75,820.15,905.35,947.95,0.97,58.1,0.7,Granules India shares surge over 3% after net profit surges 59% in June quarter - Upstox
+2026-12-23,POWERINDIA,S4,NEWS,3,31860.0,30070.0,33650.0,35440.0,0.97,55.6,0.62,POWERINDIA Forecast — Price Target — Prediction for 2027 - TradingView
+2026-12-23,PERSISTENT,S2+S4,EXP,3,6330.0,6145.0,6515.0,6700.0,0.95,54.5,0.62,Persistent Systems shares tumble 12% to 52-week low after Nagarro acquisition; here's what analysts say - Upstox
+2026-12-23,KRISHANA,S2+S4,ERN,3,246.15,235.0,257.3,268.45,0.94,56.7,0.58,Krishana Phoschem's (NSE:KRISHANA) Earnings Are Weaker Than They Seem - Simply Wall St
+2026-12-23,ICIL,S2,ERN,3,694.75,658.07,731.43,768.12,0.93,67.5,0.24,Indo Count Industries Limited Earnings Missed Analyst Estimates: Here's What Analysts Are Forecasting Now - Simply Wall St
+2026-12-23,SUDEEPPHRM,S2,NEWS,3,1551.3,1445.0,1657.6,1763.9,0.93,65.1,0.85,SUDEEPPHRM Forecast — Price Target — Prediction for 2027 - TradingView
+2026-12-23,MCX,S2,NEWS,3,4054.2,3915.0,4193.4,4332.6,0.9,58.2,0.83,MCX Share Price Under Pressure on BSE 100 Debut; Exchange Launches Natural Gas Lite Futures - Kotak Neo
+2026-12-23,TORNTPHARM,S2+S4,NEWS,3,5124.5,4905.0,5344.0,5563.5,0.89,58.5,0.37,TORNTPHARM Forecast — Price Target — Prediction for 2027 - TradingView
+2026-12-23,FLUOROCHEM,S2,NEWS,3,5543.9,5306.64,5781.16,6018.42,0.87,65.9,0.56,FLUOROCHEM Forecast — Price Target — Prediction for 2027 - TradingView
+2026-12-23,HDFCBANK,S4,ERN,3,868.45,848.0,888.9,909.35,0.87,61.6,0.55,"HDFC Bank Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit"
+2026-12-23,KOTAKBANK,S2+S4,EXP,3,522.0,504.5,539.5,557.0,0.86,61.9,0.95,Weekly Recap: Top-five banking pick and mutual fund stake reduction - TradingView
+2026-12-23,BALKRISIND,S4,ERN,3,2382.0,2292.1,2471.9,2561.8,0.85,54.9,0.92,We Think That There Are More Issues For Balkrishna Industries (NSE:BALKRISIND) Than Just Sluggish Earnings - Simply Wall St
+2026-12-23,CYIENTDLM,S4,ERN,3,869.85,821.3,918.4,966.95,0.84,55.5,0.68,Cyient DLM shares crash 13% despite Q2 profit rise - BusinessLine
+2026-12-23,COHANCE,S2+S4,NEWS,3,555.4,519.35,591.45,627.5,0.83,62.0,0.34,COHANCE Forecast — Price Target — Prediction for 2027 - TradingView
+2026-12-23,MARICO,S2+S4,ERN,3,950.0,923.2,976.8,1003.6,0.82,57.5,0.5,"Marico shares spurt 6% on robust Q2 earnings, positive revision in guidance - Business Standard"
+2026-12-23,LODHA,S2+S4,NEWS,3,1250.0,1147.5,1352.5,1455.0,0.77,57.8,0.82,LODHA Forecast — Price Target — Prediction for 2027 - TradingView
+2026-12-23,TATACONSUM,S4,ERN,3,1154.9,1115.0,1194.8,1234.7,0.77,58.1,0.47,Tata Consumer Products TATACONSUM Trading Window Closed Q3 FY27 - Kalkine India
+2026-12-23,SHRIPISTON,S2+S4,ERN,3,4519.4,4104.0,4934.8,5350.2,0.74,56.6,0.29,"SPR Auto Technologies Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit"
+2026-12-23,TECHM,S2+S4,ERN,3,952.5,917.0,988.0,1023.5,0.74,57.2,0.51,"Tech Mahindra Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit"
+2026-12-23,LTTS,S2+S4,NEWS,3,4508.6,4370.0,4647.2,4785.8,0.73,60.8,0.44,"LTTS, Dr. Reddy’s, Apollo Micro Systems among buzzing stocks as SENSEX, NIFTY50 trade flat in noon deals - Upstox"
+2026-12-23,ANGELONE,S2,EXP,3,397.4,378.45,416.35,435.3,0.71,64.1,0.77,Angel One Shares Fall 2% Despite November Orders Hitting 25-Month High; Daily Average Rises 11% - Kotak Neo
+2026-12-23,PWL,S4,NEWS,3,145.09,137.02,153.16,161.23,0.7,59.6,0.48,PWL Forecast — Price Target — Prediction for 2027 - TradingView
+2026-12-23,AGARWALEYE,S2,ERN,3,588.45,544.8,632.1,675.75,0.68,63.2,0.84,Impressive Earnings May Not Tell The Whole Story For Dr. Agarwal's Health Care (NSE:AGARWALEYE) - Simply Wall St
+2026-12-23,GKWLIMITED,S3,ERN,3,1651.3,1580.0,1722.6,1793.9,0.68,51.2,7.73,GKW Limited Resubmits Machine-Readable Q2 FY27 Results to NSE - Multibagg AI
+2026-12-23,AARTIPHARM,S2,,3,1183.3,1089.9,1276.7,1370.1,0.66,61.1,0.71,Aarti Pharmalabs (NSE:AARTIPHARM): What Is the Analyst Meet Scheduled for 23 December 2026? - Kalkine India
+2026-12-23,EICHERMOT,S2,NEWS,3,8363.0,8110.0,8616.0,8869.0,0.66,63.2,0.88,"Weekly Recap: Shares reach 52-week high and Emkay raises target to ₹9,400 - TradingView"
+2026-12-23,MBAPL,S2+S4,ERN,3,196.68,188.66,204.7,212.72,0.66,59.0,0.59,Madhya Bharat Agro Products (NSE:MBAPL) Posted Healthy Earnings But There Are Some Other Factors To Be Aware Of - Simply Wall St
+2026-12-23,CHEMPLASTS,S2,EXP,3,338.4,302.0,374.8,411.2,0.65,68.7,0.25,"Chemplast Sanmar Plans ₹800 Crore Sale of Commodity Business, Buys 50% Cabot Sanmar Stake for ₹800 Crore - Kotak Neo"
+2026-12-23,GROWW,S2,NEWS,3,240.98,230.31,251.65,262.32,0.62,64.0,0.67,Groww shares in focus on Tues: Up 42% in 2026| Broker firm overtakes Zerodha in NSE F&O trader count | Should you buy? - Livemint
+2026-12-23,SJS,S4,NEWS,3,2178.9,2067.1,2290.7,2402.5,0.62,56.7,0.56,SJS Forecast — Price Target — Prediction for 2027 - TradingView
+2026-12-23,M&M,S4,ERN,3,3484.6,3348.0,3621.2,3757.8,0.61,59.4,0.52,"M&M shares jump 4%, extend post-Q2 rally as brokerages remain bullish on auto growth despite tractor... - Moneycontrol.com"
+2026-12-23,CORONA,S2,EXP,3,2666.9,2451.1,2882.7,3098.5,0.59,62.6,0.29,ChrysCapital sells 3.8% stake in Corona Remedies; Kae Capital offloads Rs 250 crore worth of Zetwerk... - Moneycontrol.com
+2026-12-23,ENDURANCE,S2,NEWS,3,2861.7,2510.2,3213.2,3564.7,0.59,61.8,0.25,"Endurance Technologies share price zooms 12%, nears record high; what's driving the gains and should you buy? - Livemint"
+2026-12-23,MEESHO,S2,ERN,3,270.6,256.2,285.0,299.4,0.55,62.7,0.32,Meesho shares trade flat even as Q2 loss narrows to Rs 132 crore; brokerages remain mixed - Moneycontrol.com
+2026-12-23,ASTERDM,S2,ERN,3,854.55,764.0,945.1,1035.65,0.52,64.8,0.79,"Aster DM Quality Care shares soar 8% as Q2 PAT grows 34% YoY, patient volume surges 12% to 2.2 million - Upstox"
+2026-12-23,NAVINFLUOR,S2,NEWS,3,11736.0,11058.0,12414.0,13092.0,0.52,68.2,0.73,NAVINFLUOR Forecast — Price Target — Prediction for 2027 - TradingView
+2026-12-23,ZYDUSWELL,S3,NEWS,3,458.45,421.0,495.9,533.35,0.51,54.5,2.98,Should You Buy Zydus Wellness Limited (NSE:ZYDUSWELL) For Its Upcoming Dividend? - Simply Wall St
+2026-12-23,KFINTECH,S4,NEWS,3,1004.0,956.0,1052.0,1100.0,0.5,59.9,0.55,KFINTECH Forecast — Price Target — Prediction for 2027 - TradingView
+2026-12-23,RATNAVEER,S2,,3,514.55,468.7,560.4,606.25,0.44,83.0,0.26,"Hubtown, Ratnaveer Precision, AGI Infra, Marsons freeze at 20% lower limit - Business Standard"
+2026-12-23,NEULANDLAB,S2,NEWS,3,22855.0,21305.0,24405.0,25955.0,0.43,63.0,0.49,NEULANDLAB Forecast — Price Target — Prediction for 2027 - TradingView
+2026-12-23,STARHEALTH,S2,NEWS,3,632.2,599.05,665.35,698.5,0.42,68.5,0.83,STARHEALTH Forecast — Price Target — Prediction for 2027 - TradingView
+2026-12-23,MANAKCOAT,S2,EXP,3,200.39,166.77,234.01,267.63,0.41,69.2,0.33,Manaksia Coated Metals (NSE:MANAKCOAT) Signs MoU for ₹545 Crore Kutch Expansion - Kalkine India
+2026-12-23,PTCIL,S2,ERN,3,26315.0,22380.0,30250.0,34185.0,0.4,58.6,0.55,"PTC Industries Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit"
+2026-12-23,LTFOODS,S4,EXP,3,430.1,401.25,458.95,487.8,0.38,58.2,0.77,"LT Foods snaps 4-day losing streak, jumps 8% on plan to acquire MK Foods - Business Standard"
+2026-12-23,TEXINFRA,S4,NEWS,3,125.03,115.01,135.05,145.07,0.38,55.7,1.1,"Welspun Living, Texmaco Infrastructure shares jump up to 6% after block deals; key details - Upstox"
+2026-12-23,DALMIASUG,S2+S4,ERN,3,537.3,481.2,593.4,649.5,0.37,60.4,0.81,Investors Can Find Comfort In Dalmia Bharat Sugar and Industries' (NSE:DALMIASUG) Earnings Quality - Webull
+2026-12-23,FSL,S4,ERN,3,299.0,289.0,309.0,319.0,0.36,57.2,0.63,"Stock to buy after Q2 Results 2026: Anand Rathi sees 25% upside in this IT stock in 12 months | Target price, rationale - Livemint"
+2026-12-23,LT,S2,ERN,3,4290.0,4080.0,4500.0,4710.0,0.35,64.8,0.85,"L&T share price jumps 6% after strong Q2 results 2026 | Should you buy, sell or hold? Check target, upside - Livemint"
+2026-12-23,BBOX,S2,NEWS,3,1122.6,997.0,1248.2,1373.8,0.34,67.0,0.68,BBOX Forecast — Price Target — Prediction for 2027 - TradingView
+2026-12-23,GMMPFAUDLR,S2,NEWS,3,1594.6,1450.1,1739.1,1883.6,0.34,64.5,0.32,GMMPFAUDLR Forecast — Price Target — Prediction for 2027 - TradingView
+2026-12-23,PPLPHARMA,S2,NEWS,3,269.74,250.01,289.47,309.2,0.34,66.1,0.56,PPLPHARMA Forecast — Price Target — Prediction for 2027 - TradingView
+2026-12-23,MMFL,S2,NEWS,3,730.3,666.05,794.55,858.8,0.3,64.7,0.64,MMFL Forecast — Price Target — Prediction for 2027 - TradingView
+2026-12-23,STYLEBAAZA,S2,EXP,3,693.9,576.1,811.7,929.5,0.3,77.2,0.45,Aditya Kumar Halwasiya acquires 6 per cent stake in Baazar Style Retail through Block Deal - ET Retail
+2026-12-23,FAZE3Q,S2,ERN,3,678.85,550.0,807.7,936.55,0.29,67.4,0.13,Faze Three's (NSE:FAZE3Q) Earnings Are Weaker Than They Seem - Simply Wall St
+2026-12-23,MANOMAY,S2,NEWS,3,297.0,274.05,319.95,342.9,0.28,73.5,0.8,Manomay Tex India Share Price Target 2026 Analyst Forecast - Univest
+2026-12-23,SAMBHV,S2,EXP,3,188.09,178.75,197.43,206.77,0.28,63.4,0.71,"Sambhv Steel Tubes shares jump 8%, extend two-day surge to 24% on heavy volumes; expansion plans in focus - Moneycontrol.com"
+2026-12-23,URBANCO,S2,ERN,3,204.02,185.42,222.62,241.22,0.26,67.9,0.78,Urban Company shares fall over 9% intraday as Q2 net loss widens to ₹182.4 crore - Upstox
+2026-12-23,BOROSCI,S3,ERN,3,117.29,103.0,131.58,145.87,0.25,63.8,3.46,Borosil Scientific (NSE:BOROSCI) Q2 FY27 Results and Bharuch Furnace Plan - Kalkine India
+2026-12-23,BHEL,S2,ERN,3,452.4,421.3,483.5,514.6,0.24,61.1,0.72,"BHEL shares fall over 4% despite stellar Q2; CLSA flags rich valuations, JM Financial raises target - Moneycontrol.com"
+2026-12-23,HLEGLAS,S2,,3,523.5,388.1,658.9,794.3,0.24,73.8,0.87,HLE Glascoat NSE:HLEGLAS Share Price Movement Explained - Kalkine India
+2026-12-23,RKFORGE,S2,NEWS,3,908.05,808.7,1007.4,1106.75,0.23,71.1,0.8,RKFORGE Forecast — Price Target — Prediction for 2027 - TradingView
+2026-12-23,MOTILALOFS,S2,,3,1309.0,1213.0,1405.0,1501.0,0.22,65.4,0.63,Motilal Oswal Financial Services (NSEI:MOTILALOFS) Stock Forecast & Analyst Predictions - Simply Wall St
+2026-12-23,COFORGE,S2,ERN,3,2309.0,2203.1,2414.9,2520.8,0.2,66.4,0.36,"25% Upside In Coforge Shares? Motilal Oswal Bets On AI Boom, Says $5 Billion Revenue Target Is Ahead Of Plan - NDTV Profit"
+2026-12-23,GOKEX,S2,NEWS,3,950.85,783.0,1118.7,1286.55,0.2,77.5,0.71,GOKEX Forecast — Price Target — Prediction for 2027 - TradingView
+2026-12-23,ZYDUSLIFE,S2,NEWS,3,1330.0,1195.9,1464.1,1598.2,0.2,71.3,0.5,ZYDUSLIFE Forecast — Price Target — Prediction for 2027 - TradingView
+2026-12-23,NDRAUTO,S3,ERN,3,751.35,690.0,812.7,874.05,0.19,58.8,2.03,Solid Earnings May Not Tell The Whole Story For NDR Auto Components (NSE:NDRAUTO) - Simply Wall St
+2026-12-23,ATHERENERG,S2,NEWS,3,2205.0,1932.6,2477.4,2749.8,0.18,73.8,0.76,ATHERENERG Forecast — Price Target — Prediction for 2027 - TradingView
+2026-12-23,CYIENT,S2,ERN,3,1464.8,1359.35,1570.25,1675.7,0.18,68.5,0.38,Cyient shares rally 11% to 52-week high as Q2 profit soars 17% QoQ; dividend of ₹12/share declared - Upstox
+2026-12-23,JUBLPHARMA,S2,NEWS,3,1165.3,988.05,1342.55,1519.8,0.18,73.5,0.84,JUBLPHARMA Forecast — Price Target — Prediction for 2027 - TradingView
+2026-12-23,CENTUM,S2,,3,5221.9,4230.0,6213.8,7205.7,0.17,70.5,0.92,Centum Electronics Share Price Rally After 70:30 Rafael JV Announcement to Manufacture Defence Systems in India - Kotak Neo
+2026-12-23,HUBTOWN,S2,NEWS,3,276.83,223.12,330.54,384.25,0.17,78.9,0.96,"Hubtown gets BSE, NSE trading approval for 2.73 crore QIP shares - scanx.trade"
+2026-12-23,NYKAA,S2,ERN,3,383.65,362.7,404.6,425.55,0.16,62.1,0.93,"Stock Picks Today: NSE, SBI, BSE, Nykaa, IndusInd Bank And More On Brokerages' Radar - NDTV Profit"
+2026-12-23,SAILIFE,S2,ERN,3,2151.5,1951.0,2352.0,2552.5,0.16,75.1,0.9,"Sai Life soars 10%, hits record high on strong Q2 earnings - Business Standard"
+2026-12-23,AKUMS,S2,NEWS,3,936.2,858.48,1013.92,1091.63,0.15,73.3,0.73,AKUMS Forecast — Price Target — Prediction for 2027 - TradingView
+2026-12-23,POONAWALLA,S2,ERN,3,537.7,488.35,587.05,636.4,0.14,65.4,0.77,Poonawalla Fincorp Q2 FY27 Results: PAT Rises 406.8% YoY To ₹375 Crore As Net Interest Income Grows - Kotak Neo
+2026-12-23,SHREEJISPG,S2,EXP,3,958.75,863.0,1054.5,1150.25,0.13,68.0,0.68,"Shreeji Shipping promoters sell 30 lakh shares in OFS, stake drops to 86% - scanx.trade"
+2026-12-23,ARFIN,S2,ERN,3,123.56,113.05,134.07,144.58,0.12,77.8,0.99,We Think Arfin India's (NSE:ARFIN) Profit Is Only A Baseline For What They Can Achieve - Simply Wall St
+2026-12-23,GALAPREC,S2,ERN,3,1400.0,1098.1,1701.9,2003.8,0.12,68.9,0.81,Gala Precision Engineering Q2 FY27 Results Board Approval - Kalkine India
+2026-12-23,MINDACORP,S2,ERN,3,820.1,698.65,941.55,1063.0,0.12,72.1,0.4,Minda Corp vs Happy Forgings Share: Q2 FY27 Compared - Univest
+2026-12-23,FORCEMOT,S2,,3,25970.0,22790.0,29150.0,32330.0,0.1,80.9,0.95,Here's Why We Think Force Motors (NSE:FORCEMOT) Is Well Worth Watching - Simply Wall St
+2026-12-23,NELCAST,S2,NEWS,3,214.36,165.81,262.91,311.46,0.1,77.7,0.24,Nelcast (NSE:NELCAST) Could Be A Buy For Its Upcoming Dividend - Simply Wall St
+2026-12-23,AEGISLOG,S2,NEWS,3,1479.0,1334.7,1623.3,1767.6,0.08,67.8,0.88,AEGISLOG Forecast — Price Target — Prediction for 2027 - TradingView
+2026-12-23,ARIS,S2,EXP,3,218.61,190.8,246.42,274.23,0.08,71.9,0.66,Arisinfra Solutions promoter buys 4.75 lakh shares; stake rises to 21.59% - scanx.trade
+2026-12-23,MAXHEALTH,S2,NEWS,3,1136.5,1051.9,1221.1,1305.7,0.08,69.1,0.73,"Buy Max Health Futures:
+SL 980 Tgt 1000, 1010, 1020
+- Healthcare stocks looking very strong
+
+Buy Sansera Engineering:
+SL 3825 Tgt 3940, 3980, 4025
+- CLSA initiated coverage with target for 4950
+- ADS business showing strong growth momentum
+
+#StockOfTheDay #MaxHealthcare #MAXHEALTH #HealthcareStocks - Facebook"
+2026-12-23,SHAILY,S2,NEWS,3,3851.2,3378.7,4323.7,4796.2,0.07,72.6,0.8,"Shaily Engg Plastics Target Share Price, Shaily Engg Plastics Share Price Forecast - The Economic Times"
+2026-12-23,JMA,S2,NEWS,2,105.78,104.6,106.96,108.14,7.7,53.7,0.56,"JMA Buyback: 12,59,754 Shares Extinguished by Jullundur Motor Agency - Kalkine India"
+2026-12-23,INDHOTEL,S2,NEWS,2,895.85,875.15,916.55,937.25,1.85,51.9,0.87,INDHOTEL Forecast — Price Target — Prediction for 2027 - TradingView
+2026-12-23,TINNARUBR,S4,ERN,2,948.55,911.9,985.2,1021.85,1.62,57.6,0.34,"Tinna Rubber and Infrastructure Limited Share Price, Results and Technical Analysis | 19 November 2026 - Kalkine India"
+2026-12-23,NGLFINE,S4,,2,2920.8,2800.0,3041.6,3162.4,1.48,53.0,0.27,
+2026-12-23,KAYA,S3,NEWS,2,302.9,277.05,328.75,354.6,1.44,43.4,2.58,"Kaya Target Share Price, Kaya Share Price Forecast - The Economic Times"
+2026-12-23,WIPL,S4,,2,163.18,158.0,168.36,173.54,1.3,50.8,0.04,WIPL | Western India Plywoods Ltd. Stock Overview (India: NSE ) - Barron's
+2026-12-23,AIROLAM,S4,,2,101.49,96.0,106.98,112.47,1.28,54.2,0.86,AIRO LAM LIMITED Share Price - Live NSE: AIROLAM Stock Price & Chart - Upstox
+2026-12-23,MANCREDIT,S4,,2,292.3,263.1,321.5,350.7,1.25,59.5,0.68,Mangal Credit and Fincorp MANCREDIT Trading Window Closure - Kalkine India
+2026-12-23,BIL,S4,EXP,2,1153.4,1020.4,1286.4,1419.4,1.09,59.8,0.76,Tieramet’s 1:1 Demerger Split Copper From BIL Wind and Land Assets - Multibagg AI
+2026-12-23,ZIMLAB,S2+S4,EXP,2,153.71,142.64,164.78,175.85,0.96,56.0,0.99,Zim Laboratories ZIMLAB Investor Meet December 2026 - Kalkine India
+2026-12-23,ALBERTDAVD,S4,NEWS,2,802.1,747.5,856.7,911.3,0.91,53.5,0.57,Albert David Share Price Target 2026: Rs 850 Analyst Forecast - Univest
+2026-12-23,ARTEMISMED,S4,NEWS,2,339.0,319.8,358.2,377.4,0.83,55.2,0.77,ARTEMISMED Forecast — Price Target — Prediction for 2027 - TradingView
+2026-12-23,DBOL,S2+S4,ERN,2,160.05,150.05,170.05,180.05,0.64,60.6,0.48,Dhampur Bio Organics DBOL Trading Window Closed Q2 FY27 - Kalkine India
+2026-12-23,PATELRMART,S2,ERN,2,250.47,233.25,267.69,284.91,0.49,61.4,0.35,"Patel Retail Accelerates Growth in Q1 FY27; Total Income Rises 69% YoY to ₹310 Cr, PAT Grows 37% - ANI News"
+2026-12-23,VSSL,S2,ERN,2,413.25,364.65,461.85,510.45,0.49,63.5,0.19,Do Vardhman Special Steels' (NSE:VSSL) Earnings Warrant Your Attention? - Simply Wall St
+2026-12-23,NINSYS,S2,ERN,2,1426.5,1185.5,1667.5,1908.5,0.37,80.4,0.28,NINtec Systems (NSE:NINSYS) Strong Profits May Be Masking Some Underlying Issues - Simply Wall St
+2026-12-23,AVTNPL,S2,,2,111.72,103.01,120.43,129.14,0.23,66.1,0.38,AVT Natural Products NSE:AVTNPL Volume Spurt Clarification - Kalkine India
+2026-12-23,GLOBAL,S2,,2,172.59,146.62,198.56,224.53,0.21,71.1,0.35,AKIKO GLOBAL SERVICES L Share Price - Upstox
+2026-12-23,AERONEU,S2,NEWS,2,102.0,93.9,110.1,118.2,0.2,77.1,0.12,Aeroflex Neu Share Price Target 2026: Rs 105 Analyst Forecast - Univest
+2026-12-23,CEIGALL,S2+S4,ERN,2,389.1,365.8,412.4,435.7,0.15,55.5,0.57,"Ceigall India Stock: Session Move, Earnings and Momentum Readings - Kalkine India"
+2026-12-23,SANATHAN,S2,NEWS,2,628.55,586.05,671.05,713.55,0.15,65.5,0.38,Buy Sanathan Textiles; target of Rs 675: Emkay Global Financial - Moneycontrol.com
+2026-12-23,AAREYDRUGS,S2,ERN,2,122.63,104.97,140.29,157.95,0.03,63.8,0.4,Aarey Drugs AAREYDRUGS Q2 FY27 Unaudited Results - Kalkine India
+2026-12-23,ORIENTHOT,S2,,1,177.81,173.16,182.46,187.11,1.85,52.2,0.68,Does Oriental Hotels (NSE:ORIENTHOT) Deserve A Spot On Your Watchlist? - Simply Wall St
