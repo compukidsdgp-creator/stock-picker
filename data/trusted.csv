@@ -1,3 +1,4 @@
 date,ticker,score,verdict,sector,s1_trend,s2_fund,s3_risk,s4_news,fscore,delivery_pct,entry,stop,target_1r,target_2r,why,headline,diversified
-2026-12-24,ORCHPHARMA,5,DROP,Healthcare,True,False,True,True,4.0,,1079.55,1037.85,1121.25,1162.95,failed: Fundamentals,ORCHPHARMA Forecast — Price Target — Prediction for 2027 - TradingView,False
-2026-12-24,KOTAKBANK,5,DROP,Financial Services,True,True,True,False,,,514.25,504.5,524.0,533.75,failed: News,"Kotak Mahindra Bank Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",False
+2026-12-30,STYLEBAAZA,5,DROP,Consumer Cyclical,True,False,False,True,6,,630.4,607.55,653.25,676.1,"failed: Fundamentals, Risk","Baazar Style Retail Insiders May Regret Not Buying More, Market Cap Hits ₹25b - Simply Wall St",False
+2026-12-30,CYIENT,5,DROP,Industrials,True,False,True,True,4,,1400.1,1348.0,1452.2,1504.3,failed: Fundamentals,Cyient DLM continues to bleed; stock crashes 34% in two sessions after Q3 warning — what you need to know - Upstox,False
+2026-12-30,NRBBEARING,5,DROP,Consumer Cyclical,True,False,True,True,6,,512.65,496.8,528.5,544.35,failed: Fundamentals,NRBBEARING Forecast — Price Target — Prediction for 2027 - TradingView,False
